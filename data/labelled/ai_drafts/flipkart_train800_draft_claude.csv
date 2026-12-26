@@ -1,0 +1,801 @@
+item_id,rating_stars,cleaned_review,review_type,aspect,sentiment,confidence,needs_review
+L00001,3,product solid cool duration maintaining temprature good mentioned,product,insulation,positive,high,
+L00002,4,bottles looking nice claimed rust proof made unisteel bt correct claim need check using bottles,product,design_usability,positive,medium,
+L00003,5,bottle really good keeps water hot hours good work pexpo flipkart,product,insulation,positive,high,
+L00004,5,like much also good product thank flipkart,irrelevant,none,none,high,
+L00005,3,quality bottle bad bottle ok ok price range well seen leakage bottle accidentally falls hands cause lot damage metal quality could little better,product,durability,negative,medium,
+L00006,5,amazing bottle looks stylish vaccum insulated bottle keeps hot water hours easily great deal got rs,product,insulation,positive,high,
+L00007,5,nice bottle hot water stayed maximum hours,product,insulation,positive,high,
+L00008,3,product good water stays hot hours put boiling point disadvantage disadvantage top cap made plastic pouring water plastic gets burnt gradually feel taste plastic burn water better pour water without cap top one fill hot water fullest close cap definitely cap burn water taste like least made bott read,product,other,negative,medium,yes
+L00009,5,tested morning receiving product filled chilled water maintain mind blowing product committed filled chilled water morning next check cold water bottle really recommend go,product,insulation,positive,high,
+L00010,2,cleaning brush flask retain heat even hour,product,insulation,negative,medium,
+L00012,1,ordered blue true ware tuff flask got grey one disappointed clicked exchange showed unavailable really upset,seller_delivery,none,none,high,
+L00013,5,happy bought necessity everyone design also lovely love thanx flipkart,product,design_usability,positive,medium,
+L00014,5,loved leakage proof big bottle worth money loved,product,leakage,positive,high,
+L00015,5,nice go satisfied product keep water warm cold depending hotness coldness water,product,insulation,positive,high,
+L00016,5,good product nice price thanks flipkart,irrelevant,none,none,medium,
+L00017,1,bad product hot water last sell type product harmfull reputation,product,insulation,negative,medium,
+L00018,5,happy price quality really valuable smart carring,product,value,positive,medium,
+L00019,5,nice one product milton best deal given flipcart absolutely cold hr thanks flipcart,product,insulation,positive,medium,
+L00020,1,leak proof base started leaking month use,product,leakage,negative,high,
+L00021,3,poor quality hours hot storage expecting bad quality,product,insulation,negative,medium,
+L00022,1,heat retained minutes dont purchase flask,product,insulation,negative,high,
+L00023,3,actual bottle sending image showing flipkart bottle size cap size increased capacity bottle,seller_delivery,none,none,medium,
+L00025,1,size bottle small even litr according bottle size price high,product,other,negative,low,yes
+L00027,1,product quality good even actual price product showed cost product r cheating customers showing discount flipcart entertain like type sellers,mixed,durability,positive,medium,yes
+L00028,5,good quality brought second tim fren n c lov thnku ekart,product,durability,positive,medium,
+L00029,5,product good easy monitoring amount water intake happy product go,product,design_usability,positive,medium,
+L00030,5,superb really nice purchase flipkart go carry tea coffee really nice keep bevarages hot hours usage thanks flipkart,product,insulation,positive,high,
+L00032,1,product takan march good time th may cold water hour,product,insulation,negative,medium,
+L00033,5,nice bottle good quality thank flipkart,product,durability,positive,low,yes
+L00034,3,well doubt original product product need upgrade price,product,value,negative,low,yes
+L00035,3,used good bottom like hot hours hot flasck thank,product,insulation,positive,medium,
+L00036,1,product food graded plastic ps pp food grade plastic,product,other,neutral,low,yes
+L00037,5,really superb foremost thing indian brand really happy quality product affordable price tag time come kick called brands like milton go made india made india high quality products love pexpo keep growing,product,value,positive,medium,
+L00038,4,awesome quality great looking perfect size,product,design_usability,positive,medium,
+L00039,5,bottle good quality superb colour also pretty worth everyday use,product,design_usability,positive,medium,
+L00041,1,insulation normal cools within hrs working expected,product,insulation,negative,high,
+L00042,2,insulation effective hours sensitivity felt external surface effective,product,insulation,negative,low,yes
+L00043,1,product good think bad chip plastic quality product,product,durability,negative,medium,
+L00044,5,like product good superb botal good quality products useful home traveling totally like product,irrelevant,none,none,medium,
+L00046,2,low quality whenever fall new dent,product,durability,negative,high,
+L00047,5,good quality colour good product price,product,design_usability,positive,low,yes
+L00048,5,really good product value money looking good keep water cool hours would like recommend product purchase last year purchased milton flip lid hot cold thermosteel bottle hour cooling warming capacity ml flask pack silver paid rs unfortunately neither keeping water cool hours summer hot winter product cello lifestyle flask g read,product,insulation,positive,medium,
+L00049,3,lid smells using somedays expected better product money,product,cleaning,negative,medium,
+L00050,4,bottle looks cool easy carry lock system really good safety feature using last days update one month usage thanks flipkart sushmita,product,portability,positive,medium,
+L00051,4,nice one worth money keeps water cold long hours u carry work places stays cold depends temparature totally worth price bulky,product,insulation,positive,medium,
+L00052,4,product good like much value money thank,product,value,positive,medium,
+L00053,2,bottle cap change bottle fall time cap break,product,durability,negative,high,
+L00054,5,colour bit dark overall good quality bottle,product,design_usability,positive,low,yes
+L00057,5,quality much better brands also love bottom rounded inside keep protein sticking corners bought several would highly recommend best gym sports,product,cleaning,positive,medium,
+L00058,2,drunk time leakages water face top,product,leakage,negative,high,
+L00059,1,buy product insulated bottle water become hot hour,product,insulation,negative,medium,
+L00062,1,difficult maintain hotness even hours know work winter total wastage money bottle insulation benefit,product,insulation,negative,high,
+L00063,3,bottle quite good feel change taste familiar per copper bottle cons per given details think copper bottle told getting dents also pure copper attached image taking longer usual pic uploaded even wifi days used days rest pov feedback purely satisfied details month,product,other,negative,low,yes
+L00065,4,tested hot water stay near hours helpful winter days usual flipkart good delivering product commited time thinking switch competitive seller,mixed,insulation,positive,high,yes
+L00066,4,good product would one buy branded copper bottle bottle available good quality lower price go flipkart smart buy must say flipkart brand,product,value,positive,low,yes
+L00069,1,good product water getting cold mins good hot water built quality good look like cheap product cello brand,product,insulation,negative,low,yes
+L00070,3,waste money use water leak side bottle,product,leakage,negative,high,
+L00072,3,look wise shown water stay hot hours said disappointed,product,insulation,negative,medium,
+L00074,5,pexpo hot cold water bottle good really amazing material good look also good,product,durability,positive,low,yes
+L00075,1,flask stay warm two month satisfy,product,insulation,negative,low,yes
+L00076,2,flask mantain hot cool liquid long time hours,product,insulation,positive,low,yes
+L00078,1,worst product ever buy someday uses water bottle feel like sulphur,product,other,negative,medium,yes
+L00080,1,buy product useless hrs temperature maintained hrs,product,insulation,negative,medium,
+L00081,5,boldfit tumblr durable water bottle perfect outdoor enthusiasts features sleek design lid wide mouth easy cleaning adding ice bottle keeps drinks cold warm hours making practical convenient ideal active lifestyles,product,design_usability,positive,medium,
+L00082,1,bad product temperature control maximum time hours,product,insulation,negative,medium,
+L00083,1,want give right product use keep plastic bottle instead steel seeing picture please trust flipkart replacement refund make excuses friends please trust app,seller_delivery,none,none,medium,
+L00084,1,using one month insulation become weak cool water becomes normal hrs bad quality bottle,product,insulation,negative,high,
+L00085,1,one started leaking around days use looks like minor leak lower sim covered paint usage days paint flaked water pressure started leaking,product,leakage,negative,high,
+L00086,3,bottom bottle got rusty within months use,product,durability,negative,high,
+L00088,5,five stars would hesitate recommend fellow travelers looking water bottle,irrelevant,none,none,high,
+L00090,1,hotness water even half hour worst product milton,product,insulation,negative,high,
+L00091,3,nice product ss steel awesome quality,product,durability,positive,medium,
+L00092,3,bottle look aesthetic yet straw little complicated use,product,design_usability,negative,medium,
+L00093,3,ca keep water either temperature longer period time,product,insulation,negative,medium,
+L00094,1,third class product ever cheat name usha printed name famous company bad,seller_delivery,none,none,low,yes
+L00095,5,water hot hours feel good yet checked cooling part,product,insulation,positive,medium,
+L00096,3,chemical like smell stainless steel quality good,product,other,negative,medium,yes
+L00098,1,fragile upto mark earlier used good product quality degraded water leaking,product,durability,negative,medium,
+L00099,1,flask heat three month use times,product,insulation,negative,low,yes
+L00100,5,best water bottle range quality good qnd stylish design value money product,product,value,positive,medium,
+L00101,5,easy use easy wash space friendly highly praised buyer,product,cleaning,positive,medium,
+L00103,5,nice product worth leak proof look good carry deficiult,product,leakage,positive,medium,
+L00104,1,waste buy material worst next day purchase broken,product,durability,negative,high,
+L00105,4,product good retains temperature even durable competitively priced pls go,product,insulation,positive,medium,
+L00106,4,suitable hot milk may split use hot water long time hours approximately,product,insulation,positive,low,yes
+L00107,4,water stays hot hours good bootle,product,insulation,positive,high,
+L00109,1,good product break days quality poor,product,durability,negative,high,
+L00110,4,product material best product also amazing high quality stainless steel,product,durability,positive,medium,
+L00112,5,go fill water till place hits cap otherwise see leakage top,product,leakage,negative,low,yes
+L00113,5,good product love much good qualilty rough use,product,durability,positive,medium,
+L00114,5,bottle truely osmm quality heartily nycc thx flipkart amazing products love entire team,irrelevant,none,none,medium,
+L00115,1,tea milk hot hr satisfied reading reviews taken worthy useful hot storage,product,insulation,negative,low,yes
+L00116,3,cap product lil abnormal close find difficult close times rest product good,product,design_usability,negative,medium,
+L00117,1,said leak proof facing leak issue suggest others,product,leakage,negative,high,
+L00118,5,amazing product per image worth money,product,value,positive,low,yes
+L00119,3,except paint job every thing else good buy non disposable item expect look time least,product,durability,negative,medium,
+L00120,2,bottle neck material gets chipped sharp edge came finger came contact get cut take medical assistant,product,durability,negative,medium,
+L00122,3,good product outer finish bottle upto mark using week colour starts fading nd scratches csn seen everywhere making look old,product,durability,negative,high,
+L00123,5,good product ordered blue colour bottle receive orange colour bottle happy orange colour main thing printed price product rs flipkart seller showing rs giving discount rs delivery charge rs total cost rs capacity water bottle keeps water hours cold,mixed,design_usability,positive,medium,yes
+L00124,1,water started leaking first use top portion cap,product,leakage,negative,high,
+L00125,1,hours warm cold fooled mee like normal water bottle,product,insulation,negative,medium,
+L00126,5,product fabulous liked nothing best product,irrelevant,none,none,high,
+L00127,5,insulated bottle easy carry keeps water cold hot long duration good comfortable,product,insulation,positive,medium,
+L00128,3,excellent konakondi ra ayya idi chetta paluchaga unnayi bottle vere emina brands unte chudandi excellent chetta product idi,irrelevant,none,none,low,yes
+L00129,5,flask change taste tea helpful bakery tea stalls,product,other,positive,low,yes
+L00130,5,like magic potion keeps drinks perfect temperature day long whether icy cold water scorching day piping hot coffee chilly morning bottle delivers every time plus sleek design fits perfectly hand doesnt leak drop anyone wants enjoy beverages style convenience,product,insulation,positive,high,
+L00131,5,excellent quality around hours hotness temperature made india,product,insulation,positive,medium,
+L00132,5,keeps water hot cool long hours material product excellent best product price value money,product,insulation,positive,high,
+L00133,1,looks good keep liquids hot may good one hour waste money even work week,product,insulation,negative,medium,
+L00134,5,good durable also light weight even good design impressive size lovely product leak proof,product,durability,positive,medium,
+L00135,3,good enough tea coffee water getting cold quickly,product,insulation,negative,medium,
+L00136,1,bad product keep hot even hour,product,insulation,negative,high,
+L00139,2,looks good performance reduced within hour,product,insulation,negative,medium,
+L00141,1,keep water liquids hot cold hours functions normal bottle,product,insulation,negative,medium,
+L00142,1,capacity holding hot water low could even insulate hour bad experience,product,insulation,negative,medium,
+L00143,5,square type bottles unique design beneficiary pet bottle bottle made triton safety pet bottle,product,design_usability,positive,medium,
+L00144,1,changing mrp claiming discount quantity ok,seller_delivery,none,none,medium,
+L00145,5,product mind blowing osm result hot cold water duration hot cold water hour fully satisfied flask thank flipkart give valuable product,product,insulation,positive,medium,
+L00146,5,quality u want buy go undoubtly,irrelevant,none,none,medium,
+L00147,5,received product seen picture nice product,irrelevant,none,none,low,yes
+L00148,2,nice product color started fade weeks use please improve quality product,product,durability,negative,high,
+L00149,4,keeps liquid hours good product price need moderate least,product,insulation,positive,medium,
+L00150,1,cap much loose water leak cap good option according features price high happy,product,leakage,negative,high,
+L00151,5,handy sleek aesthetic bpa plastic loved go,product,design_usability,positive,high,
+L00152,1,worst product within hour total heat left,product,insulation,negative,high,
+L00153,5,keep water hot winter many hrs,product,insulation,positive,high,
+L00154,3,good quality keeps beverages hot atleast hours big size carry,product,insulation,positive,medium,
+L00155,5,received colour wanted really cute would purchase niece,product,design_usability,positive,medium,
+L00156,3,plastic coating bottle expected wise value money,product,value,negative,low,yes
+L00157,2,two days bottle leaking worst product,product,leakage,negative,high,
+L00158,5,design bottle amazing light weight carry build quality good cap made plastic feel solid fit perfectly leakage value money product strongly recommended everyone,product,design_usability,positive,medium,
+L00160,5,love expectation come true design alsoo super cute,product,design_usability,positive,high,
+L00161,4,recommend best section quality could better overall great product,product,durability,positive,low,yes
+L00162,5,love flask pexpo vacuum insulated stainless steel flask keeps drinks hours black color make stylish highly recommended trekking camping daily office use think good office good quality premium looking thermosteel bottle highly recommended,product,insulation,positive,medium,
+L00163,5,product receive good today receive deliver days thats gud fast delivery lets see works good bad quality wiise gool nd look classy lovely color pakaging ousider little messy otherwise sooo good nd delhi boy also genuine person nd polite gud purchase wooow,mixed,design_usability,positive,medium,yes
+L00164,5,checked water stays hot hours like much,product,insulation,positive,high,
+L00165,5,nice product thanks best compliment best performance deliver boy thanks flipcard,mixed,other,positive,low,yes
+L00166,5,water bottles good leak proof also bought wife also loves,product,leakage,positive,medium,
+L00167,1,waste money small size cap closed properly,product,other,negative,low,yes
+L00168,5,full satisfied product nd price thnk u flipkart,product,value,positive,low,yes
+L00170,1,bottle squeezes easily one fall difficult close open lid lacks friction,product,design_usability,negative,medium,
+L00171,3,good looking use normal temperature water store,product,design_usability,positive,medium,
+L00172,3,ok ok type product price range seems refurbished product manufacturer tried cover black spots polishing purchased today,seller_delivery,none,none,low,yes
+L00173,1,product nice hours hot flask light weight,product,insulation,negative,low,yes
+L00174,5,nice product steel quality good good hot water remain hot hrs cold water recommend buy,product,insulation,positive,medium,
+L00176,3,bottle top edges properly molded sharp good children use,product,other,negative,low,yes
+L00177,2,suggest buy product product design poor lid cap design poor get tightened temperature felt body poor quality,product,design_usability,negative,medium,
+L00178,1,caps cap cover came poor quality,product,durability,negative,medium,
+L00179,4,item super ok warranty card bill attached,seller_delivery,none,none,low,yes
+L00180,5,good nice supper quality product also regular uses fine stainles steel quality good looking beautiful thank much flipkart,product,durability,positive,medium,
+L00181,3,average hot cold water insulation time hours write review,product,insulation,neutral,medium,
+L00182,5,particularly happy bottle goes perfectly existing bottle shipment made secure packaging bottle predicted thank professional reliable handling premium feel,mixed,design_usability,positive,medium,yes
+L00183,3,bottle good provide two caps bottle black color plastic cap good licks water another steel cap licked proven,product,leakage,negative,medium,
+L00184,3,product good leaks inverted pressure applied fridge good keep bags college bag travel bags leak water,product,leakage,negative,medium,
+L00186,1,liqvid hot cool jar minit west prouduct loos money,product,insulation,negative,medium,
+L00187,3,big one leak another good build quality superb design feels good serves purpose,product,leakage,negative,low,yes
+L00188,3,months completed working water heat kept waste,product,insulation,negative,medium,
+L00189,5,really nice waterbottle affordable price value money leakproof stylish look cute,product,value,positive,medium,
+L00190,5,one best quality water bottles loving design perfect nd durable light weight worth buying nd size perfect try,product,durability,positive,medium,
+L00191,5,nice bottle excellent color good storage,product,design_usability,positive,medium,
+L00192,5,nice quality compare milton bottle vs pexpo different soo going buy worth hours minimum hot water soo good,product,insulation,positive,medium,
+L00193,5,good product colour per beautiful value leakage problem,product,leakage,positive,low,yes
+L00194,1,bad product plastic bottle bad smell,product,cleaning,negative,medium,
+L00195,1,horrible design leak proof water leakage started month,product,leakage,negative,high,
+L00196,3,nice bottel returned thought insulated bottel normal steel bottel,product,insulation,negative,medium,
+L00197,1,want multy layer jug single layer totally useless,product,other,negative,low,yes
+L00198,1,product even keeping water hot hour product given similar plain water bottle zero thermal capacity water milk become cool within minutes,product,insulation,negative,high,
+L00201,2,product fine water remains hot long hours keeps water hot hours,product,insulation,positive,low,yes
+L00202,3,better choice hot cold water remains hours,product,insulation,positive,medium,
+L00203,5,nice useful product helps fulfilment daily water requirementsl body,irrelevant,none,none,medium,
+L00204,5,best quality product best market useful product especially summer season drink water stay safe,irrelevant,none,none,medium,
+L00205,5,nice bottle keeps liquid warm long design bottle good value money worth buying,product,insulation,positive,medium,
+L00206,5,everything best bottle superb size little bit small,product,other,negative,low,yes
+L00207,2,bottle caps quality issues using times gaps caps,product,durability,negative,medium,
+L00208,5,good product price tested flask putting hot water still hot,product,insulation,positive,medium,
+L00212,1,poor quality heat maintained temperature buy product dont recommend waste money poor product,product,insulation,negative,medium,
+L00213,5,small compact design mini stainless steel thermos cool looks better grip easily holds beverages like tea coffee keep hot ot cold longer hours non spill leak proof design easy wash carry around,product,design_usability,positive,medium,
+L00215,5,set perfect easily carry gym college traveling thank flipkart,product,portability,positive,medium,
+L00217,5,water bottle good worth money leak proof happy product write review use,product,leakage,positive,medium,
+L00218,2,next winter season working hot water came cold within one two bad experience,product,insulation,negative,high,
+L00220,5,keeps water hot hours outer temperature delhi degrees celsius good product,product,insulation,positive,high,
+L00221,1,bad quality replacement rejected buying product,mixed,durability,negative,medium,yes
+L00223,4,bottle hardness good quality also nice good appearance bottle looks nice attractive sufficient quantity,product,durability,positive,medium,
+L00224,1,good light water got hot minutes thin waste money,product,insulation,negative,low,yes
+L00225,5,really awesome product comfortable bottle really stainless steel bottle thank much,product,durability,positive,medium,
+L00226,1,black rubber band installed inside bottle good health children hot water stored drink,product,other,negative,medium,yes
+L00227,3,hot cold hot cold normal good school child,product,insulation,negative,low,yes
+L00228,3,bottle nice however scratch proof good product price segment,product,durability,negative,low,yes
+L00229,5,water bottles beautiful iam happy tq flipkart,product,design_usability,positive,medium,
+L00230,3,ok ok product water leaking bottles cap expected brand like milton,product,leakage,negative,high,
+L00231,2,good product stay hot long time,product,insulation,positive,low,yes
+L00232,5,nice bottle good quality first ordered small one returned booked bottle flip kart awesome service accept request immediately replace new one thank u flipkart amazing customers service satisfied service thank u sooooo much,mixed,durability,positive,medium,yes
+L00233,3,good product lowest price leak proof degin space cold warm water store bottle long time,product,insulation,positive,medium,
+L00234,4,good needs emprove caps rubber quality,product,durability,negative,medium,
+L00235,1,serve tea bcz kettle jug dropped properly bcz design,product,design_usability,negative,low,yes
+L00237,1,smell days would like smell terri,product,cleaning,negative,medium,
+L00239,2,plastic bottles release foul smell containing luke warm water brought thermos bottle storing luke warm water remain warm long time n disappointment also release foul smell,product,cleaning,negative,medium,
+L00240,2,broken within two months rust proof,product,durability,negative,high,
+L00241,1,keep water warm insulated hardly min cap quality low easly breakable,product,insulation,negative,medium,
+L00242,1,retain heat functions like water bottle,product,insulation,negative,medium,
+L00243,3,quality good caps broke without reason never fell nothing happened broke,product,durability,negative,high,
+L00244,5,superb water bottle made high quality material unbreakable motivates us finish water helps hydrating especially gym freaks must,product,durability,positive,medium,
+L00246,1,cap inner low quality filling water tight plastic scobs falling water paint internal wall bottle getting days use literally wasted money using anymore,product,durability,negative,medium,
+L00247,3,good steel little bit thin could thick otherwise perfect,product,durability,negative,medium,
+L00249,1,worst quality buy model hot water retains upto,product,insulation,negative,medium,
+L00250,1,hot even two hours bad product dont buy,product,insulation,negative,high,
+L00251,1,lid become defective one week neither flipkart milton respond responsibly bad experience utter disappointing,mixed,durability,negative,medium,yes
+L00252,4,really good bottle light weight unique design purity copper loved,product,weight,positive,medium,
+L00253,4,good product colour n design awesome,product,design_usability,positive,medium,
+L00254,5,good excellent product taste different types copper bottle,product,other,positive,low,yes
+L00256,1,worst store heat poured tea heat gone half hour place mode also mode cool,product,insulation,negative,high,
+L00258,5,sir good ja bought bottle family need bottles like type peacock design ut stock please sir provide type bottle type offer buy bottles,irrelevant,none,none,medium,
+L00259,5,regular customer pexpo must say pexpo amazing quality flask maintains temperature hrs even better milton big brands,product,insulation,positive,high,
+L00263,2,product really freezer safe scratch resistant really liked design although good expected one thing bottle falls break easily careful want ice water freez half water otherwise break cold temperatures full water cleaning water bottle hard bottle cleaners brushes specifically used cleaning bottles small water holes,product,durability,negative,medium,
+L00264,1,west ugly product bad smell bottle quality bad,product,cleaning,negative,medium,
+L00265,3,copper bottle leak proof use home putting desk table ca carry bag loose lid,product,leakage,negative,medium,
+L00267,4,good quality using traveling capacity flask cup hours hot minimum,product,insulation,positive,medium,
+L00268,3,good cap loose long time uses,product,design_usability,negative,medium,
+L00269,5,good useful product keeos water hot cold hour surely good storage long time use leakage heavy weight fully satisfied product fully happy,product,insulation,positive,medium,
+L00270,3,light weight poor quality compare plastic bottle ok value money medium quality,product,durability,negative,medium,
+L00271,3,bottle quality good poor quality handling strip,product,durability,positive,low,yes
+L00272,1,poor product poor heat proof insulation failure water heat downed two days,product,insulation,negative,high,
+L00273,5,pexpo kettle offers excellent temperature retention keeping liquids hot cold extended periods sturdy stainless steel build durable sleek kettle easy clean comfortable handle lid ideal daily use better quality money compared brands market,product,insulation,positive,medium,
+L00274,1,poor quality recommend buy product unable hold filled temperature,product,insulation,negative,medium,
+L00275,3,face lot trouble cap sometimes become difficult open,product,design_usability,negative,medium,
+L00277,1,company logo low quality product send damaged item,seller_delivery,none,none,medium,
+L00279,1,temperature showing system bad cap break days,product,durability,negative,medium,
+L00280,5,quality excellent design really impressive loved,product,design_usability,positive,medium,
+L00283,1,cap bottle us tight result leakage water,product,leakage,negative,high,
+L00284,1,joke even keep hot cold hrs seriously fools us,product,insulation,negative,high,
+L00285,1,product cap good quality plastic brittle type,product,durability,negative,medium,
+L00286,5,nice product good useful value money,product,value,positive,medium,
+L00287,3,worst product waste money try buy days lid broken,product,durability,negative,medium,
+L00288,3,bottle made ss steel single walled water bottle ca maintain temperature hot cold water used replacement plastic water bottle,product,insulation,negative,medium,
+L00289,1,worst product smells bad even repeated cleaning quality bad think steel flipkart check product quality matches description provided seller bad smell ca use complete waste money,product,cleaning,negative,medium,
+L00291,5,genuine quality product delivered attractive rate high quality material quick delivery,mixed,durability,positive,medium,yes
+L00292,5,water bottle perfect daily hikes fill ice water morning stays cold entire day,product,insulation,positive,high,
+L00294,3,bottle leak proof hot water staying long,product,leakage,positive,low,yes
+L00296,3,like bottle colour bottle faded quickly,product,durability,negative,medium,
+L00298,3,like flask actual capacity less children may prefer,product,other,negative,medium,yes
+L00301,3,look bottle good easy carry plastic bottle hard easily breakable bottle already broken,product,durability,negative,medium,
+L00302,3,opening closing bottle problem easy heavy,product,weight,negative,medium,
+L00303,3,build quality good top weak tip broke opened first time,product,durability,negative,medium,
+L00304,3,one side slightly bent delivered issue delivered along cover bag better value money well,mixed,durability,negative,medium,yes
+L00305,5,nice quality easy clean stay long hot n cold useful fit bag properly,product,portability,positive,medium,
+L00306,4,loved product must buy conincidenlty matches background,product,design_usability,positive,low,yes
+L00307,1,cap always open make bag completely wet doubt waste product,product,leakage,negative,high,
+L00309,5,durable strong product works well keeping water warm outer case also good quality best thing hot cold used winter summer keeping water condition price also affordable,product,insulation,positive,medium,
+L00312,3,initially stank bit flask proved promising terms expected foul smell went away vinegar plus water put consistent basis bad smell eventually withered away reiterating functionality upto mark keep liquids hot cold long long hours perfect companion seasons product received shown picture starts stank beginning,product,cleaning,negative,medium,
+L00314,5,good quality product look good contain ml water leak proof buy product,product,leakage,positive,medium,
+L00316,3,get dirty quickly inside sometime seem difficult clean need clean day otherwise water waste bad,product,cleaning,negative,high,
+L00317,1,water remain cold hot use days,product,insulation,negative,medium,
+L00318,3,well liked design quality upto mark means match milton standard hope fake plastic quite thin press little bent easily type quality expensive would rathee buy steel adding perks delivery time always,product,durability,negative,medium,
+L00321,1,water leaks bottle dont buy may see positive star review dont confused dont buy,product,leakage,negative,high,
+L00323,1,bottle cute doubt worst product quality worse keeping drinks hot cold menstion keep hours recommend product companies product buy product waste money,product,insulation,negative,medium,
+L00324,5,first thanks flipkart amazing product thank timely delivery finally suggest buy product,mixed,other,positive,low,yes
+L00325,5,good product satisfied buy good quality low price gym goers use,product,value,positive,medium,
+L00326,3,hot tea coffee store hot water happier tea storage getting quickly normal state,product,insulation,negative,medium,
+L00327,1,water leakage problem cap color fading weight bulky,product,leakage,negative,medium,
+L00330,1,water bottle drink bad smell battery show temperature smell battery inside odour get drink,product,cleaning,negative,medium,
+L00331,5,bottle added modern collection bottles great carry perfect size ensure water intakes proper,product,design_usability,positive,medium,
+L00332,2,product good looks website page cheap plastic feel premium,product,design_usability,negative,medium,
+L00334,5,nice product easy carry happy additional cute toys sticker tq,product,portability,positive,low,yes
+L00335,2,editing review month use cap broken easily opening cap quality poor,product,durability,negative,high,
+L00336,2,got broken within single day really cheap glass quality avoid buying,product,durability,negative,high,
+L00337,5,5/5 true picture leak proof approximately glass water holds quality also fine,product,leakage,positive,medium,
+L00338,3,hrs cooling hrs water tast change water temperature increase continus,product,other,negative,medium,yes
+L00339,5,new design new fashion new look wow also totally leak proof,product,leakage,positive,medium,
+L00340,3,looks exactly picture feels difficulty closing lid silicon brush meant cleaning missing package also heat holding capacity less ok product price,mixed,design_usability,negative,medium,yes
+L00341,3,hot system longer time hot tea gets cold within,product,insulation,negative,medium,
+L00342,3,keep cold hot water bottle temperature maintained hours start decreasing range price really good bottle travel use,product,insulation,positive,medium,
+L00343,2,product plastic water even stay hot long,product,insulation,negative,medium,
+L00344,1,bad cap quality leakage loose bottle cap,product,leakage,negative,high,
+L00345,3,quality good cap easily removable fit tight simple pull remove cap face first time,product,design_usability,negative,low,yes
+L00346,3,ca hold hot water temperature valuable,product,insulation,negative,medium,
+L00348,5,exactly looks good quality product must buy worth price,product,value,positive,medium,
+L00349,1,one worst product never buy product,irrelevant,none,none,medium,
+L00350,5,insulated vacuum flask keeps coffee hot hours perfect long lightweight easy carry lid seals tightly preventing spills sleek design build make great companion daily use,product,insulation,positive,high,
+L00351,2,please buy water bottle think fake copy cello starts smelling bad also words written vanishing,seller_delivery,none,none,medium,
+L00353,5,though bottle good looking bad smell,product,cleaning,negative,medium,yes
+L00354,1,water hot time per mentioned hours hours getting cool check cold water,product,insulation,negative,high,
+L00355,1,good buy treo glass bottle better borosil borosil take brand value quality product,product,other,negative,low,yes
+L00357,1,poor build quality cap cracked months usage recommend purchase poor item,product,durability,negative,high,
+L00358,3,leakage issues much high price worth,product,leakage,negative,medium,
+L00359,1,white plastic rubber cover loose drops,product,durability,negative,medium,
+L00360,1,photo light blue dark good enough,seller_delivery,none,none,low,yes
+L00361,3,maintain temperature even hours hot drinks becomes warm still keeping,product,insulation,neutral,low,yes
+L00363,2,totaly failed item water leak leak leak,product,leakage,negative,high,
+L00365,1,feels cheap touch carry get better bottle less price milton cello go one terrible,product,durability,negative,medium,
+L00367,5,product super fine trendy drawback colour loss bottom little use,product,durability,negative,medium,yes
+L00368,2,bottle leak proof started leaking day delivered doesnt stay temperature water stored value money design good dont fall design n color,product,leakage,negative,high,
+L00369,3,one month use bottle design gorgeous design lasting,product,design_usability,positive,medium,
+L00370,5,recently purchased insulated water bottle absolutely loving bottle keeps drinks hot hours hours cold even longer hours stainless steel material durable easy clean value money,product,insulation,positive,high,
+L00373,2,proper thermosteel put hot water inside bottle hours water cold think normal water bottle,product,insulation,negative,high,
+L00374,1,bad product please buy waste money,irrelevant,none,none,medium,
+L00375,2,honest transparent review thank advance within days colour started coming lid part making noise,product,durability,negative,medium,
+L00376,5,amazing product litre capacity weeks facing issues loose cap leakage dents far reasonable purchase truly worthy buy without hesitation also keeps water per temperature cold water keeps cold vice versa,product,value,positive,medium,
+L00377,3,using days black color tearing bottle paint getting real fast wo even last long u want buy go steel color black blue,product,durability,negative,high,
+L00379,5,excellent product quality quantity wise best purchase price range better best known brand available market water staying hot till blindly go,product,insulation,positive,medium,
+L00380,5,bottle comes good quality cap tight water leakage issue flipkart delivery super fast received next day placing order,mixed,leakage,positive,high,yes
+L00381,1,bottle paint removed quickly bad experience reached expectations,product,durability,negative,high,
+L00382,1,bottle started showing bends days use,product,durability,negative,high,
+L00384,1,straw loose water leak doesnt give anyy stickers scratches bottle worth money,product,leakage,negative,medium,
+L00385,1,water starts leaking bottle neck two days use due glossy finish even small scratches appear significant making recommended purchase,product,leakage,negative,high,
+L00386,5,get enough pure plain copper laquar coated bottle craftsmanship top notch size means fewer refills must anyone looking enjoy benefits drinking copper vessel,product,design_usability,positive,medium,
+L00387,3,product good costly need improve packaging,mixed,other,positive,low,yes
+L00388,1,worst getting full plastic smell quality bad,product,cleaning,negative,medium,
+L00389,5,best copper plated water bottle amazing results best daily use,product,other,positive,low,yes
+L00390,5,perfectly matched schedule flaw u see image bottom rubber perfectly sticked expect type carelessness brosil brand except everything awesome recommend buy,mixed,durability,negative,medium,yes
+L00391,1,milton shine stainless steel woter bottle pordact hot water,product,insulation,negative,low,yes
+L00392,1,buy one quite heavy easily portable best cello,product,weight,negative,medium,
+L00393,5,love product value money aesthetic design,product,value,positive,medium,
+L00394,1,well looks like picture third bottle small first bottle big second bottle size mentioned bad quality becomes clear rinsing,mixed,other,negative,medium,yes
+L00395,5,excellent nice product thanq flipkart team,irrelevant,none,none,medium,
+L00396,2,quality bottle good also supplier name mentioned bottle shown purchased time,seller_delivery,none,none,medium,
+L00397,3,highest hour cold water cheap quality,product,insulation,negative,medium,
+L00398,3,please order flipkart assured seller sometimes cap starts sounding opening closing,product,design_usability,negative,medium,
+L00399,5,good product material also good use,product,durability,positive,low,yes
+L00400,5,awesome traveling cold water keep water cool almost hours happy,product,insulation,positive,high,
+L00401,1,poor quality hours water hot ya cold mainten bad product,product,insulation,negative,high,
+L00402,3,normal steel bottle painted show kohli photo earn money value money go milton cello price good quality,seller_delivery,none,none,medium,
+L00403,3,value money light weight leak proof,product,leakage,positive,low,yes
+L00404,3,leak proof cant carry travel made replacement replaced one also came know manufacturing defect manufacturing design expect olden days quality milton,product,leakage,negative,medium,
+L00405,5,brilliant mind blowing product value money satisfied product really hot cold water bottle,product,insulation,positive,medium,
+L00406,5,steel bottles better plastic glass ones safe use easy clean best price range,product,cleaning,positive,medium,
+L00407,4,nice product price little less product absolutely value money,product,value,positive,medium,
+L00408,2,one cool water bottle hot water keliye use,product,insulation,negative,medium,
+L00410,3,writting review month usage water stays hot hours hard clean jug price high according product performance fool invest money product,product,cleaning,negative,medium,
+L00411,3,best product color design ar temporary,product,design_usability,negative,low,yes
+L00413,5,good product cold water remains upto hours,product,insulation,positive,high,
+L00414,2,waste product using months keeps water hot hr even less totally waste money wo recommend buy,product,insulation,negative,high,
+L00415,5,looking stylish functional water bottle help stay hydrated throughout day water bottle fantastic choice bottle features time markers encourage consistent hydration making perfect athletes fitness enthusiasts anyone wants improve water intake,product,design_usability,positive,medium,
+L00416,5,quality product easy carry use specially long travel quality also good,product,portability,positive,medium,
+L00417,5,great product lid leak proof worth buying,product,leakage,positive,medium,
+L00418,5,amazing product shown size good easy wash,product,cleaning,positive,medium,
+L00419,3,takes quite long time delivering product love colour quality good,mixed,design_usability,positive,medium,yes
+L00420,3,quality wise good colour fading day day,product,durability,negative,medium,
+L00421,1,hot water become cold within hours,product,insulation,negative,high,
+L00422,5,value money good design leak proof system good durability,product,value,positive,medium,
+L00423,3,holding heat longer time hrs liquid gets lukewarm,product,insulation,negative,medium,
+L00424,4,packing good like product color fully satisfied love go,mixed,design_usability,positive,medium,yes
+L00425,3,quality product good water leakage problem,product,leakage,positive,low,yes
+L00427,2,use tea pot short period main defects keeps hot water hours,product,insulation,negative,medium,
+L00428,1,insulation good would recommend another bottle good carrying water lookwise nicee,product,insulation,positive,low,yes
+L00429,5,super cute usable sipper easy carry handle keep liquid hot cold long period like alot,product,portability,positive,medium,
+L00431,1,bottle cute doubt worst product quality worse keeping drinks hot cold menstion keep hours ordered thought would good recommend product companies product buy product waste money,product,insulation,negative,medium,
+L00432,3,good plastic holding strap weak cap broke one stroke bottle fell cap side started leaking water point time,product,durability,negative,high,
+L00434,3,using six months hot water tea stored upto six hours insulation good enough use dairy products lassi,product,insulation,positive,medium,
+L00435,1,water liquid issue resolve front lid,product,leakage,negative,low,yes
+L00436,1,writing review using product days feeling disappointed days paint product starts peeling first bottom side paint continues peel quality paint poor,product,durability,negative,high,
+L00438,3,size gd long tym garam rahta,product,insulation,positive,low,yes
+L00439,5,nice product ever seen price range,irrelevant,none,none,medium,
+L00441,1,waste product hrs hot hrs maintain hot,product,insulation,negative,medium,
+L00442,5,wow beautiful sets bottles quality really appreciated good colour design price affordable,product,design_usability,positive,medium,
+L00443,5,amazing water bottle like look awesome first class feeling like,product,design_usability,positive,medium,
+L00444,5,best class non insulated unbreakable fridge bottle better plastic fridge bottles must every household,product,durability,positive,low,yes
+L00445,3,get steaker much disappointed flipkart expect order things flipkart time becz trust onwards think many times order stuffs,seller_delivery,none,none,medium,
+L00447,5,much satisfied product much cheaper offline shops better buy special days like big savings days,product,value,positive,medium,
+L00448,2,product looking good leak proof draback temperature retains fir,product,insulation,negative,medium,
+L00449,5,real time hours hot bole water good product thanks cello happy,product,insulation,positive,medium,
+L00450,4,good keep water hot u filled hours ago water temperature gets low sometime recommend u go milton,product,insulation,positive,medium,
+L00451,5,bottles great almost good tupperware ones help drinking since fliptops well,product,design_usability,positive,medium,
+L00453,3,difficult clean even guidelines leak proof also successful,product,cleaning,negative,medium,
+L00454,1,great flask type bottle hold heat,product,insulation,negative,low,yes
+L00455,1,cap fitting get loose month use leakproof waste money bottle,product,leakage,negative,high,
+L00456,5,quality good really like worth specified price kept water warm highly recommend,product,insulation,positive,medium,
+L00457,5,good product delivery slow worth buying cups thanks flipkart,mixed,other,positive,medium,yes
+L00458,5,good quality good price brand value matters lot,product,value,positive,medium,
+L00459,3,looks much better compared competition handy serves basic purpose expect maintain temperature entire day may throughout night may disappointed extent comparing brands like celio milton bottles nevertheless good buy intent use content within hrs,product,insulation,negative,medium,
+L00460,3,bottle promised water cooled easily hour hot water kept might defective piece bottle spacious another peice ordered good kept water temperature constant several hours,product,insulation,negative,medium,
+L00461,2,bad quality plastic cap bottle water storage bad quality west money,product,durability,negative,medium,
+L00462,1,really bad product honest review bought infant hot water kept bottle gets cold within min insulation made steel hold hot outside shows heat intact heat get released metalic body buy honestly bought another milton duo auqua,product,insulation,negative,high,
+L00464,4,nc bottle u buy looking luxurious leakage best feature grip,product,leakage,positive,medium,
+L00465,3,quality expected still decent buy might want spend little better quality product requirement met brought travel purposes,product,durability,negative,medium,
+L00466,2,four bottles broken months quality much good,product,durability,negative,high,
+L00467,1,worst product withstand heat even mins,product,insulation,negative,high,
+L00468,3,good packaging quality check must delivery,mixed,other,positive,low,yes
+L00469,3,bottle good keeps water temperature longer time bottle tap tight open close spring tight might break plastic closing bottle tap opening problem else everything looks fine,product,design_usability,negative,medium,
+L00470,3,average cleaning difficult use r coffee else ok ok,product,cleaning,negative,medium,
+L00471,3,protect good delivery time also good delivery man collect extra money bad quickly punished delivery boy,seller_delivery,none,none,high,
+L00472,1,fell four fit height get dent cap get break,product,durability,negative,high,
+L00473,5,good product quality baby thanks flipkart,product,durability,positive,low,yes
+L00474,1,lid proper fits pour tea open one side tea become cold within half n hour,product,insulation,negative,medium,
+L00475,2,good quality one month work properly,product,durability,negative,medium,
+L00476,5,super good color value money good quality,product,value,positive,medium,
+L00477,5,colour pretty keeps water hot maximum efficiency till hours starts cooling worth price range,product,insulation,positive,medium,
+L00478,4,good product happy flip kart delivery boy takes much time deliver product,mixed,other,positive,medium,yes
+L00479,5,wonderful good hot cold water carry hot water upto hours,product,insulation,positive,medium,
+L00481,4,water leakage light weight design nice drank water felt smell maybe related steel using past half month still feel,product,cleaning,negative,medium,
+L00482,1,originally copper glass copper color applied glass using day copper color removed,mixed,durability,negative,medium,yes
+L00483,1,name milton sold cheap product insulated disappointed,product,insulation,negative,medium,
+L00484,3,quality bottole way much worst u think get,product,durability,negative,medium,
+L00485,3,improve hot holding milton flask little lesser rating,product,insulation,negative,medium,
+L00486,1,works hours kept boiled water bottle kept hot became lite warm water,product,insulation,negative,high,
+L00488,1,bad product cold going normal maximum minutes happy required refund money,mixed,insulation,negative,high,yes
+L00489,1,using months review stop keeping water hot cold half hours price melton cello better insulated water bottles waste money product,product,insulation,negative,high,
+L00490,3,bad smail hours open cap bade smail,product,cleaning,negative,medium,
+L00491,5,value money phone holder placed shown image good product,product,portability,positive,low,yes
+L00492,5,product good beyond expectations wow love shopping flipcart,irrelevant,none,none,medium,
+L00493,5,good quality sipper excellent service provided flipkart,mixed,design_usability,positive,low,yes
+L00496,1,dnt waste money buying product dnt good quality simple waste try better seller,mixed,durability,negative,low,yes
+L00497,3,body quality average hardness level inconsistent product description says bottle silicon rings cap silicon ring inside saving grace bottle,product,durability,negative,medium,
+L00498,3,product wo good would returned expert returning search every website see qualities everything u know rating everything written spent much time writing pls use valuable description,irrelevant,none,none,low,yes
+L00499,5,excellent products looks good nice color go without hassitation,product,design_usability,positive,medium,
+L00501,5,amazing buy father night shift take tea useful,product,other,positive,low,yes
+L00502,1,worrest product hold heat even hours water gets cold fastly,product,insulation,negative,high,
+L00503,3,nice design quality good thanks flipkart time delivery,mixed,durability,positive,medium,yes
+L00504,5,product good go quality superb look pretty,product,design_usability,positive,medium,
+L00505,4,product nice love design colour sustain heat hrs maximum hrs overall quality good,product,insulation,positive,medium,
+L00506,4,nice good product used two months good quality,product,durability,positive,medium,
+L00507,5,useful kettle job keeping fluids warm cold hours built durable easy carry worth money,product,insulation,positive,medium,
+L00508,3,average goods good middle class family,irrelevant,none,none,medium,
+L00509,4,expected cap steel plastic quite disappointed overall product good,product,design_usability,negative,medium,
+L00510,5,nice product purchase flipkart reasonable price,product,value,positive,low,yes
+L00511,1,one day changed color looked like even original copper coated thin layer coating one day could see inner metal layer,product,durability,negative,high,
+L00512,3,super coin product ok worth money bad quality west money,product,durability,negative,low,yes
+L00513,1,hot water remains hrs lead bottle good leakage inner vaccum costly compare popular brand,product,insulation,negative,medium,
+L00515,1,bad buy cap leakage water warm hours buy,product,leakage,negative,high,
+L00516,5,amazing quality looks soo premium hand easy carry well must buy,product,design_usability,positive,medium,
+L00517,1,one week bottle cap starts leaking buy product,product,leakage,negative,high,
+L00518,1,days becomes normal bottle kept cool heat also color getting blur,product,insulation,negative,medium,
+L00519,5,good product cheap best specially students,product,value,positive,medium,
+L00520,1,bad product hot water getting cool within half hour disappointed,product,insulation,negative,high,
+L00521,3,headed outside also steel body also headed add hot water inside,product,other,negative,low,yes
+L00524,1,unexpected product milton doesnt keep water hot,product,insulation,negative,high,
+L00525,3,working good touch sensitive keep cold water staying much longer time say picture,product,insulation,positive,low,yes
+L00526,5,nice lid cup water remains hot n cold hrs sure sweet n sober design must u traveling,product,insulation,positive,medium,
+L00531,4,colour combination much good things okh,product,design_usability,positive,medium,
+L00532,1,rust proof water getting leaked days usage,product,leakage,negative,medium,
+L00533,5,nice useful water bottles good product thank u flipkart keep good quality product,irrelevant,none,none,medium,
+L00534,1,poor colour damaging days exchange facility also available,mixed,durability,negative,medium,yes
+L00536,3,bottle cap made full plastic wo use filling hot water leakage found cap better buy normal cap instead flip fop cap better buy steel cap also overall ok slite,product,leakage,negative,medium,
+L00537,2,colour water bottle mark paint peels within days better go steel one without paint,product,durability,negative,high,
+L00538,1,two days using copper colour bottle cap faded discolored worst product,product,durability,negative,high,
+L00539,5,bottles beautiful durable designs pretty still using also milton trustworthy sometimes bottle cap tightened much worth price stick pretty long,product,durability,positive,medium,
+L00540,3,good product regular use expect pour hot water usage,product,insulation,negative,low,yes
+L00541,1,hour keeps hot cold seems fake hot soup goes cold minutes buy waste money,product,insulation,negative,high,
+L00542,1,bottle smelling putting water hours stainless steel think healthy drink water,product,cleaning,negative,medium,
+L00545,2,product leaks bends turns black day unlike copper bottles,product,leakage,negative,medium,
+L00546,5,superb quality gallon water bottle worth buying product made good quality plastic looks stylish comes handle easy carry leakproof easy clean,product,portability,positive,medium,
+L00547,3,finish outer surface good polish loosing surface time,product,durability,negative,medium,
+L00548,4,best product comfortable item beautiful bolte feel better walk around,product,design_usability,positive,medium,
+L00551,1,bad smeal coming even properly clean month thy return,product,cleaning,negative,high,
+L00552,3,good purchase nothing special like milton,irrelevant,none,none,medium,
+L00553,4,product good super quality different colour,product,durability,positive,medium,
+L00554,1,worth money month flask turn water bottle,product,insulation,negative,medium,
+L00556,5,exactly image v got thanks filp cart wonderful quality stays hrs hot water using months tq,mixed,insulation,positive,medium,yes
+L00557,3,water smells like petrol even washing several days able use,product,cleaning,negative,high,
+L00558,1,bottle leaking colour started fading within two days since purchase worth amount paid,product,leakage,negative,high,
+L00559,2,water bottle colour fade problem interested product,product,durability,negative,high,
+L00561,1,quality product good copper thin press bottle pressure bends,product,durability,negative,medium,
+L00562,5,best price quality good insulation amazing keep water cold hours think go,product,insulation,positive,medium,
+L00563,4,nice product compared peer group brand go,irrelevant,none,none,medium,
+L00564,5,nice kept hot upto less amount water approx half glass though must come ltre,product,other,negative,medium,yes
+L00565,1,useless product hot stays even minutes,product,insulation,negative,high,
+L00566,3,nice bottle pour hot water water hot anyone wants store hot water right choice,product,insulation,positive,medium,
+L00567,5,best class gallon fully satisfied thanks flipkart,irrelevant,none,none,medium,
+L00568,1,pathetic cooling effect stopped couple months even bottle neck started rust claim stainless steel borosil standard fallen drastically,product,insulation,negative,high,
+L00569,1,cap breakable water leakage quality bad,product,leakage,negative,medium,
+L00570,5,worth product got delivered yesterday evening around mom kept warm water hot morning must buy product,mixed,insulation,positive,medium,yes
+L00572,2,bottle cheap quality plastic cheap color good quality bottle worth money waste money buy regret sure,product,durability,negative,medium,
+L00573,5,good amazing quality hot cold water hours ordered hubby tea lover make cup tea save,product,insulation,positive,medium,
+L00574,1,really waste provided loose cap properly fit bottle,product,leakage,negative,medium,
+L00575,3,bottle good bottle cap button low quality due bad button cap bottle open automatically,product,design_usability,negative,medium,
+L00576,5,nice bottle durable water remaining hot long time also made india product delivery person good earth person happy product thanku flipkart provide,mixed,insulation,positive,medium,yes
+L00577,1,quality product worst got good reviews putting cheat product,seller_delivery,none,none,medium,
+L00578,3,useless product got rusted uses worth buying,product,durability,negative,high,
+L00580,5,overall thoroughly impressed insulated bottle perfect accessory keeps drinks hot cold hours really liked quality steel feels premium must say much better available bottles market,product,insulation,positive,high,
+L00581,2,keep beverage hot hours think plastic cap reason heat dissipation looking proper thermos flask go,product,insulation,negative,medium,
+L00582,2,bottle working properly getting hot getting cold water within usage worst product worst brand,product,insulation,negative,high,
+L00583,5,branded bottle good personally like milton bottle lot one also good beautiful,irrelevant,none,none,medium,
+L00586,3,wow bottles amazing material used also fab good product recommend buy gave three star bcoz packing goid,mixed,other,positive,medium,yes
+L00587,3,look good quality plastic bit low however rupees might worthy depends requirement,product,durability,negative,medium,
+L00588,4,nice quality hot cold water bottle,product,durability,positive,low,yes
+L00589,1,low quality thin copper gets dent every time,product,durability,negative,high,
+L00592,5,reviewing months buy blindly bottle fallen several times nothing happened,product,durability,positive,high,
+L00593,5,worth buying good nice product handle rotatable,product,design_usability,positive,medium,
+L00594,5,quality good light weight thank u,product,weight,positive,medium,
+L00595,5,worth buying smell easy clean light weight,product,cleaning,positive,medium,
+L00597,1,inside finishing bottle proper smell paints comes bottle whenever want drink water irritating,product,cleaning,negative,medium,
+L00598,4,quality good easy clean value foe money hr tea hot hr mild warm,product,cleaning,positive,medium,
+L00599,5,awesome color cool carry anywhere insulation power also good easy clean loved,product,insulation,positive,medium,
+L00601,1,bottle caps closing correctly bottles leaking designed waste square type,product,leakage,negative,high,
+L00603,1,dissatisfied product using tea mentioned temprature hours bottle hours never suggested type product future really happy flipkart product,product,insulation,negative,medium,
+L00604,1,bad quality please check product flipkart,irrelevant,none,none,medium,
+L00606,4,packaging nice designer also good water cool long lime,mixed,insulation,positive,medium,yes
+L00607,2,bottle ok cap useful bcz provide additional cap useful general purpose,product,design_usability,positive,low,yes
+L00608,1,said insulated normal bottle hot water remain hot even half hour also,product,insulation,negative,high,
+L00609,5,excellent good product thank u flip kart,irrelevant,none,none,medium,
+L00610,5,good product price range looks really good well problem color start deteriorating u use,product,durability,negative,medium,yes
+L00611,1,bought even month ago specially making tea travelling really disappointing used first time felt hot water got cold could make tea bought specially borosil brand high price high hopes felt cheated,product,insulation,negative,high,
+L00612,1,bad product cheap quality using week colour gone bottle quality weak,product,durability,negative,high,
+L00613,5,product nice like picture keep cold water cold day nice design,product,insulation,positive,medium,
+L00615,5,copper bottle exceeded expectations stylish durable keeps water cool throughout day,product,insulation,positive,medium,
+L00616,5,good helpful product much satisfied product value money,product,value,positive,medium,
+L00617,4,nice product according recomend product go,irrelevant,none,none,medium,
+L00619,5,good product useful happy product osm thankyou flipkart love,irrelevant,none,none,medium,
+L00620,1,poor quality product waste money buy,irrelevant,none,none,medium,
+L00621,5,good quality milton product goes long way back famous quality good buy highly recommended,product,durability,positive,low,yes
+L00623,5,absolutely fantastic bottle quality spot amazed form factor well believe one better hot flasks convenient travelling least water stays hot really long time,product,insulation,positive,medium,
+L00624,1,product bad months use flask ca keep cold hot,product,insulation,negative,medium,
+L00625,1,worst product remain hot hours also,product,insulation,negative,high,
+L00626,3,thermal bottle single wall steel bottle normal water bottle,product,insulation,negative,medium,
+L00628,5,good flask store hot items like tea coffee water etc,product,insulation,positive,medium,
+L00629,5,quality good helpful everyone bold fit bottle marvelous,irrelevant,none,none,medium,
+L00630,3,everything fine except leakage cant carry filled bottle travelling everything spilled via nozzle opening,product,leakage,negative,high,
+L00631,5,nice product works well keep liquid hot cold followed directions given happy purchase worth price,product,insulation,positive,medium,
+L00632,3,cold heat effect release top side moisture present atmosphere condensed top side,product,other,negative,medium,yes
+L00633,2,two month baad hi bottle k pani smell aane lgi,product,cleaning,negative,medium,
+L00634,5,leak proof durable bottles home office college outings liked much shape perfect,product,leakage,positive,medium,
+L00635,4,happy product color finishing really good looks good,product,design_usability,positive,medium,
+L00638,4,good product looks good leak proof durable recommend others must buy,product,leakage,positive,medium,
+L00639,3,nice looking bottle leak proof water leakage cap change first order bottle second order bottle also leaking,product,leakage,negative,high,
+L00640,5,nice product surely go product truly kept water upto hrs,product,insulation,positive,medium,
+L00641,3,good held water hrs hot cool promises,product,insulation,positive,medium,
+L00642,2,review using month outer coving expired started coming within month looking bad worthy,product,durability,negative,medium,
+L00643,1,quality low much prized atleast times worth,product,value,negative,medium,
+L00646,3,necessary things colour remove scratches heavy,product,weight,negative,medium,
+L00647,5,classic look design stylish high quality copper lightweight durable,product,weight,positive,medium,
+L00648,5,like colour blue quality also good leaks strong bottle thanks flipkart,product,design_usability,positive,medium,
+L00649,5,copper bottle perfect daily use sturdy maintains temperature water design huge plus benefit,product,durability,positive,medium,
+L00652,5,using since one month really worth matte colour us gorgeous go,product,design_usability,positive,medium,
+L00654,3,insulated hr type single layer steel bottle,product,insulation,negative,medium,
+L00655,5,excellent quality useful winters specially u r going travelling looks premium finishing bottle fine,product,insulation,positive,medium,
+L00656,4,nice thermal valuable price thnx flipkart,product,value,positive,medium,
+L00658,5,good quality product useful travelling keep hydrated completely leak proof sturdy perfectly insulated water remains cool long hours stainless steel bottle perfect product,product,leakage,positive,medium,
+L00659,1,waste money led display working water leaking inner side bottle junk done buy product,product,leakage,negative,medium,
+L00660,5,using product since week performance product pleased use flipkart,irrelevant,none,none,medium,
+L00662,5,really good product iam happy worthy,irrelevant,none,none,medium,
+L00664,5,hello thanku flipkart service flipkart amazing excellent good job nice happy satisfied service thanks,seller_delivery,none,none,medium,
+L00665,1,poor quality water stay cool min least,product,insulation,negative,high,
+L00666,1,please west money rubbish product review use please please buy,irrelevant,none,none,medium,
+L00667,5,fine happy purchase thanks flipcart also borosil,irrelevant,none,none,medium,
+L00668,1,hot water keeping time hours coming display shows right,product,insulation,negative,medium,
+L00670,3,insulation working keeping hot water hot cold water cold hours gripping quality cap weak due leaching occurs many times,product,insulation,positive,medium,
+L00672,4,water bottle really good quality good cost leaking small amount water,product,leakage,negative,medium,
+L00673,5,product beyond expectation rate worth loved stickers came bottle totally recommend buy water bottle,mixed,design_usability,positive,medium,yes
+L00674,5,take hiking gym performs flawlessly every time insulation really works drinks stay perfect temperature hours,product,insulation,positive,high,
+L00675,1,product design good insulated water heating,product,insulation,negative,medium,
+L00676,1,value money highly costs cheap product,product,value,negative,medium,
+L00677,2,bottom bottle thin falls one time start leakage,product,durability,negative,high,
+L00681,4,product also good morning saved product quality design colour perfect du water bottle price durability strong material quality good product good product,product,durability,positive,medium,
+L00682,4,light weight thin steel overall good product easy carry,product,weight,positive,medium,
+L00683,4,best quality product good price keeps water cold hot hours,product,insulation,positive,medium,
+L00684,2,gifted mother said water reaming hot half hour really disappointed bad quality product flipkart,product,insulation,negative,high,
+L00685,5,easy clean sleek clean design durable leak proof,product,cleaning,positive,medium,
+L00686,1,bottle looks premium loved design ca recommend due poor durability started tearing apart within months even minimal use mostly short bus trips material thin easily squeezed hand without much effort unfortunately loss bottle money,product,durability,negative,high,
+L00687,3,durability bad really please buy want durable bottle type cap bottle durable,product,durability,negative,high,
+L00689,2,bottle cap contain plastic parts copper colored fitting properly,product,durability,negative,medium,
+L00691,5,super quality water bottle happy purchase,product,design_usability,positive,low,yes
+L00692,5,perfect bottle looking value money product design also nice leak proof,product,leakage,positive,medium,
+L00694,5,design bottle beautiful also lightweight use,product,weight,positive,medium,
+L00695,5,good quality bottle round shape nice grip cost bottle high overall good beautiful,product,design_usability,positive,medium,
+L00696,2,company claims keeps water hot hours used opening lid seasoned warm water use totally fails claim personally tested like water even remain warm hours pros find price cons water remain hot warm hours hard pour water lift carafe everytime suggest go milton pinnacle milton b read,product,insulation,negative,high,
+L00697,5,go waste even second second thought,irrelevant,none,none,medium,
+L00699,3,nice products wait larger volume like,product,other,negative,medium,yes
+L00700,1,half hour capability store cold hot,product,insulation,negative,high,
+L00701,5,amazing bottle bought black colour mesmerizing,product,design_usability,positive,medium,
+L00702,5,bottle keeps liquid warm cold works well almost entire day bottle feels quite sturdy little heavy good value money,product,insulation,positive,medium,
+L00703,5,good bottle happy thankyu filpcart nice delivery,mixed,other,positive,low,yes
+L00704,4,product good quality happy size quality colour look,product,design_usability,positive,medium,
+L00705,5,awesome nice quality nice size happy product quality delivery also fast,mixed,design_usability,positive,medium,yes
+L00706,3,good product kudos ekart delivering time,seller_delivery,none,none,medium,
+L00707,1,value money buy aa flask water bottle,product,value,negative,low,yes
+L00708,1,water leakage bottom days bad quality recommended,product,leakage,negative,high,
+L00709,5,nice water bottle daughter like bottle much thank u flipkart,irrelevant,none,none,medium,
+L00710,5,leak proof quality good insulated body product worthy,product,leakage,positive,medium,
+L00711,5,little bit heavy hours cold hot water,product,insulation,positive,medium,
+L00712,5,premium quality nicely insulated easy clean,product,insulation,positive,medium,
+L00713,2,writing using months insulation really poor good quality water stay hot even hours touching bottle easily feel heat transmitted environment means insulation really bad,product,insulation,negative,high,
+L00716,1,waste money name insulated bottle ca keep water cool even hrs water leaks bottle put horizontal,product,insulation,negative,high,
+L00718,4,good one low price value money,product,value,positive,medium,
+L00719,5,awesome ordered two bottles kids happy,irrelevant,none,none,medium,
+L00720,1,poor material pure stainless steel rust present inside made iron stel coating bad product disappointing,product,durability,negative,high,
+L00721,5,nice product reasonable rate good quality,product,value,positive,medium,
+L00723,5,awesome product value money good quality durability leakage ok,product,value,positive,medium,
+L00724,2,poor quality worst product waste money buy,irrelevant,none,none,medium,
+L00725,1,bad smell coming bottle washing properly changes taste water,product,cleaning,negative,high,
+L00726,3,lid broken within week ca keep cool hot thermostat,product,durability,negative,medium,
+L00727,1,worst product house milton unexpected huge brand cap leaking get locked smoothly walls bottle thin heating issue,product,leakage,negative,high,
+L00728,1,quality paint low scratches appearing bottle,product,durability,negative,high,
+L00729,1,bad cold hot water properly work manage water temperature hours,product,insulation,negative,high,
+L00730,3,flask super quality inside rubber god,product,design_usability,positive,low,yes
+L00731,1,quality rates high highly suggested money,product,value,negative,low,yes
+L00732,3,cap bottle weak breaks repeated use,product,durability,negative,high,
+L00733,4,superb small issue lightly plastic smell otherwise better product flipkart,product,cleaning,negative,medium,
+L00734,5,started using first time hours still maintaining temperature hot water,product,insulation,positive,high,
+L00735,5,recommend buy product love keeps water hot hours,product,insulation,positive,high,
+L00736,4,build quality good design also good water leaking cap need ensure always put bottle upwards milton need work water leaking problem bottle except issue everything else good,product,leakage,negative,high,
+L00737,5,nice bottom fevicol stick otherwise thing good service good,product,durability,negative,medium,yes
+L00739,5,worth money good quality tq flipcart delivered,mixed,value,positive,medium,yes
+L00740,3,product quality mark per price good cap bottle issue tight hardly otherwise water leaked,product,leakage,negative,medium,
+L00743,5,flasks good item made china product see pics,product,other,negative,low,yes
+L00744,5,horse coolant water amazing product wery good quality products value money,product,value,positive,medium,
+L00745,1,purchase bottle water liking see recorded video lying please buy,seller_delivery,none,none,medium,
+L00746,5,nice product value money buy offer,product,value,positive,medium,
+L00747,4,look wise good yet used satisfied seeing,irrelevant,none,none,low,yes
+L00748,5,love bottle light weight design also nice using gym well keep side night keeps water cool night best part easy clean,product,cleaning,positive,medium,
+L00749,5,thermos water bottle good keep water cold got effective price bottle design also good,product,insulation,positive,medium,
+L00751,5,search copper bottle got eyes one build quality good covering outside gives premium look started effects drinking water copper bottle liked copper bottle,product,durability,positive,medium,
+L00752,5,really good product someone wants buy kids go ahead,irrelevant,none,none,medium,
+L00753,5,awesome product durable bottle quality insulated water bottle superb keeps water hot cold full day perfect gym use available reasonable price overall totally satisfied product,product,insulation,positive,medium,
+L00755,5,excellent product cover made high quality bottle really nice,product,durability,positive,medium,
+L00756,3,almost hours hot cold work normal,product,insulation,negative,medium,
+L00757,2,water leakage top glass part fragile top part break frst day use waste money product,product,durability,negative,high,
+L00758,5,awesome product value money measurement given durable filter well shaker potable purchased sets,product,value,positive,medium,
+L00759,3,please buy product maximum hot water stored bottle,product,insulation,negative,low,yes
+L00760,3,want return simple use hot cold water,product,other,negative,low,yes
+L00761,1,waste damage piece use waste product money waste,product,durability,negative,low,yes
+L00763,2,water gets cool faster suitable keep hot water longer duration satisfied product,product,insulation,negative,medium,
+L00764,5,good product hotness remain useful product thank flipkart,product,insulation,positive,medium,
+L00766,5,best quality tea n coffee u hot cold cute bottle like good quality doubt superb n cute small fit every good tiffin,product,insulation,positive,medium,
+L00767,3,temperature holding capacity specification pretty good look,product,insulation,positive,medium,
+L00769,5,nice product useful product quality product superb,irrelevant,none,none,medium,
+L00770,1,used product product damaged within month eagerly purchase product quality worst,product,durability,negative,high,
+L00771,4,expected cute handy worth money spend would recommend viewers like cute fine quality products,product,design_usability,positive,medium,
+L00772,5,fascinating milton bottles best price satisfied product,product,value,positive,medium,
+L00773,2,used product find problem water leak bottle cap satisfied product,product,leakage,negative,high,
+L00774,5,nice thermosteel bottle milton size perfect delivery flipkart packaging good always,mixed,design_usability,positive,medium,yes
+L00775,3,difficult open cap children stickers use quality size good,product,design_usability,negative,medium,
+L00776,5,product quality good using best quality material hot coffee last longer liked straw also,product,insulation,positive,medium,
+L00777,4,expected bottle upto mark concern cap bit tight open,product,design_usability,negative,medium,
+L00778,3,bad thought good keep cold water cold hot water hot plzz one bey,product,insulation,negative,medium,
+L00779,1,drinking time spill shirts good buy,product,leakage,negative,high,
+L00780,4,good product modern look fine usage,product,design_usability,positive,medium,
+L00781,5,product great safisant hot cold quality fine signal used best order fast service nice thank much flipkart,mixed,insulation,positive,medium,yes
+L00782,4,value money thanks flipkart promot service,product,value,positive,medium,
+L00783,1,product good quality poor product packing low quality zeeper bag product provided suggestion purchase like quality product,mixed,durability,negative,medium,yes
+L00784,3,good price product normal use hot water,product,value,positive,low,yes
+L00785,3,milk spoil tha morning work hours milk spoil,product,insulation,negative,medium,
+L00786,2,worst quality leakage start within month waste money,product,leakage,negative,high,
+L00787,5,value money looks size wise cool,product,value,positive,medium,
+L00789,3,good size perfect one thing make disappointed one leak proof annoyed lid cracked using days,product,leakage,negative,medium,
+L00790,1,quality good worth given price please buy value money,product,value,positive,medium,yes
+L00791,3,fall floor strat leeking less durability product,product,leakage,negative,medium,
+L00792,5,vry nice product excellent vry happy bought thanks flipkart,irrelevant,none,none,medium,
+L00793,5,awesome product definitely buy look smart,product,design_usability,positive,medium,
+L00794,5,amazing quality product completely satisfied quality surely worth price,product,durability,positive,medium,
+L00795,5,good one add little waight base bottle,product,weight,positive,low,yes
+L00796,5,kettle big price reasonable totally value money,product,value,positive,medium,
+L00797,5,good product stores almost hr cold hot must say great purchase,product,insulation,positive,medium,
+L00798,5,wow bottle good love cute trending like good useful daily water intake easy drink water comes cute looking pretty stickers also love go,product,design_usability,positive,medium,
+L00799,5,flipkart services good bottle quality good,mixed,durability,positive,medium,yes
+L00800,4,quality better expected keeps water hot hours okay takes hours finish water,product,insulation,positive,medium,
+L00802,4,good quality price really worthy go,product,value,positive,medium,
+L00804,5,product best market love quality build high quality material used time thank flipkart pexpo,product,durability,positive,medium,
+L00805,2,never suggest anyone buy simple water bottle,irrelevant,none,none,medium,
+L00806,1,good leakage issue bad bottle cap,product,leakage,negative,high,
+L00807,5,nice quality durable water bottle true value money product stylish looks good handling,product,durability,positive,medium,
+L00808,1,totally useless product giving effect hour make fool people,product,insulation,negative,high,
+L00809,3,design bottle fades away days without washing hard brush bottles expensive live price quality plastic good though,product,durability,negative,medium,
+L00810,1,worst product stops working months usage initially working perfectly months work,product,durability,negative,medium,
+L00813,5,durable easy carry color looks good leak proof,product,portability,positive,medium,
+L00814,5,pretty good slightly less leak proof traditional round cap bottles ot may risky taken rough terrains outdoor backpack indoor use perfect,product,leakage,positive,medium,
+L00815,5,would say wow product perfect water bottle,irrelevant,none,none,medium,
+L00816,4,quality good light weight looking good,product,weight,positive,medium,
+L00818,5,awesome product keeps warm cold water upto hr great smooth product great price features,product,insulation,positive,medium,
+L00819,1,months heat cam body bottle hot water inside became normal,product,insulation,negative,medium,
+L00820,5,liked product sturdy manufactured well lid closes firmly keeps tea coffee hot long time easy clean inside compared products,product,insulation,positive,high,
+L00822,5,sleek design sturdy construction make stylish practical wide mouth allows easy cleaning ice addition cap ensures spills overall reliable choice staying hydrated go,product,design_usability,positive,medium,
+L00825,3,heating problem hours hot container less hours heat milk product,product,insulation,negative,medium,
+L00826,5,hot cold water bottle versatile product designed need reliable beverage solution extended periods features insulation technology keeps drinks hot hours cold hours making ideal hot coffee chilly mornings iced tea warm afternoons sturdy design ensures carried around bag without spills making suitable office use gym se read,product,insulation,positive,medium,
+L00828,1,water got plastic use keep hot water hour,product,insulation,negative,medium,
+L00829,3,bottle quality upto mark like get shrink fallen bed height upto,product,durability,negative,medium,
+L00831,3,milton bottle milton bottle printed price good bottle bottle thermal bottle normal bottle,product,insulation,negative,medium,
+L00832,5,true value money healthy wealthy save drink water bottle easy washable fine design,product,cleaning,positive,medium,
+L00833,5,great purchase amazing quality water stays decent cold hours happy price steal sure,product,insulation,positive,medium,
+L00834,1,black colour product bad like washing,product,durability,negative,low,yes
+L00835,1,product good many crutches quality okay straw also fit next time order somebody person kind product given,product,design_usability,negative,low,yes
+L00836,5,best quality send mi bottatle bag,irrelevant,none,none,low,yes
+L00837,5,nice water bottle price low happy stores lot water bit heavy colours nice leak proof satisfied product,product,leakage,positive,medium,
+L00839,5,nice product value money heat remains till hours great deal,product,insulation,positive,medium,
+L00840,5,beautiful product though colour completely different overall good product,mixed,other,positive,low,yes
+L00841,3,nice sister liked looks like attractive likes eat,irrelevant,none,none,low,yes
+L00842,5,amazing quality bottles multicolour value money deal,product,value,positive,medium,
+L00843,5,good quality good looking value money,product,value,positive,medium,
+L00844,2,worst product leaking nd also using mnth cap broken gud quality,product,leakage,negative,high,
+L00845,5,thanks flipkart n milton best use,irrelevant,none,none,medium,
+L00847,4,nice product good replacement plastic bottles,product,other,positive,low,yes
+L00848,3,buckle broken within two days usage bottle outer layer made plastic gets soo many scratches although good deal insulation good also leaks remember somedays buying look good thanks,product,durability,negative,medium,
+L00849,3,understand issue behind flipkart packaging every time order suffer low packaging quality literally toooo poor pack gifting purpose meanwhile product good,mixed,other,negative,medium,yes
+L00851,1,buy product commenting months using product smell insulated months use smell worse putting hot item,product,cleaning,negative,high,
+L00852,4,super light waight better thank flipkart,product,weight,positive,medium,
+L00853,5,bottle leakproof big enough also build quality bottle great loved value money product,product,leakage,positive,medium,
+L00854,2,toqon smart led water bottle hot water store seconds water mouth bottle everyone product buy,product,other,negative,low,yes
+L00855,1,slim fragile bottom fell hand punchured bottom edge,product,durability,negative,high,
+L00856,1,product nice temperature nice company takaroa,product,insulation,positive,low,yes
+L00857,5,wow love shown picture colour also ordered water bottle ca stay hot long time,product,insulation,negative,low,yes
+L00858,1,good product started leaking water days,product,leakage,negative,high,
+L00859,3,light weight appears like small holds half litre water easy hold also good quality overall ok ok,product,weight,positive,medium,
+L00861,3,used days everything fine water stays comfortably hot hours,product,insulation,positive,medium,
+L00862,1,water hot hours milton far better go milton,product,insulation,negative,medium,
+L00863,3,writing review one month use product look wise good keep water hot longer time keeps water hot maximum hours,product,insulation,positive,medium,
+L00864,5,recommended buy fabulous product borosil give aspects amazing product build quality specific feature good enough highly recommended,product,durability,positive,medium,
+L00865,3,got different colour ordered good bottle bit pricy glass pays travellers,mixed,design_usability,positive,medium,yes
+L00869,1,please buy poor quality one week steel lair came,product,durability,negative,medium,
+L00870,3,keeps water hot hrs otherwise keeps warm,product,insulation,neutral,medium,
+L00871,5,insulated water bottle pexpo mind blowing absolutely love colour cool stylish love carrying office daily keeps beverages hot cold hours absolutely leakproof easily fits bag go guys get anything better,product,insulation,positive,medium,
+L00872,1,bottle low quality material please buy reason give star product satisfied product,product,durability,negative,medium,
+L00873,5,bottle beautiful aesthetic comes stickers bad smell plastic easy use carry u easily clean parts bottle mechanism opening drinking also nice overall hot product,product,design_usability,positive,medium,
+L00874,3,product well quite strong stickers given,product,durability,positive,medium,
+L00875,5,good product nice looking price low,product,value,positive,medium,
+L00876,5,excellent product quality product superb design product superb,irrelevant,none,none,medium,
+L00877,1,within months usage threading gone unable use cap,product,durability,negative,high,
+L00878,5,awesome bottle bought pieces strong 5/5 cooling fast refrigerator looks 4/5 overall nice product,product,durability,positive,medium,
+L00879,1,flask poor item mark ca keep hot inside,product,insulation,negative,medium,
+L00881,2,normal water bottel cold water comes hot soon warm comes cold soon,product,insulation,negative,medium,
+L00882,3,good bottle one issue daughter broke handle,product,durability,negative,medium,
+L00883,3,packaging good good packing two bottles well condition disappointed product good worth money go,mixed,durability,positive,medium,yes
+L00886,1,quality poor handles already broken bottle wo even last week better choose something else,product,durability,negative,high,
+L00887,4,cold water kept whole night normal temp found cool body product milton,product,insulation,positive,medium,
+L00888,1,bad product exactly described waste money,product,other,negative,low,yes
+L00889,5,really happy pexpo hrs hot cold vacuum insulated water bottle keeps drinks hot hours also cold long time quality excellent design sleek bottle easy carry overall great product keeping beverages right temperature throughout day highly recommended,product,insulation,positive,medium,
+L00890,1,keeping water hot cold hour two,product,insulation,negative,high,
+L00891,5,nice product patches self daily use thank flipkart,irrelevant,none,none,medium,
+L00892,5,vacuum insulation keeps drinks hot hours cold long morning coffee afternoon iced tea appreciate included straw makes sipping easy enjoyable stainless steel construction feels durable giving confidence last long time,product,insulation,positive,medium,
+L00895,5,amazing product better many established brands selling insulated bottles aesthetically pleasing excellent product quality keeps water almost hrs star product brand kudos,product,insulation,positive,medium,
+L00896,1,new bottle smell going even multiple uses cleaned baking soda lemon hot water still issue remains along smell taste water also getting becomes unable drink pls suggest help resolve issue good experience,product,cleaning,negative,high,
+L00897,5,happy milton product reviewed say vacuum insulation keeps liquid hot cold hours using liquid times inner cap material quality also good well use upper cap easy wash loved,product,insulation,positive,medium,
+L00898,3,nice product keep water warm hours,product,insulation,positive,medium,
+L00899,3,days use steel cap bottle start cracking,product,durability,negative,high,
+L00901,5,amazing stuff useful travelling cup cheery cream need worry go,product,portability,positive,low,yes
+L00904,2,product good ducken poor quality pls give good product,product,durability,negative,medium,
+L00905,1,orange colour getting fade two days,product,durability,negative,high,
+L00906,5,good product getting hrs water hot,product,insulation,positive,medium,
+L00907,5,like design color good quality reach time thank,product,design_usability,positive,medium,
+L00908,3,colour coating good within days purchase coating gets away insulation good though,product,durability,negative,medium,
+L00909,5,good quality original product brand milton colour also good perfect thank flipkart,product,design_usability,positive,medium,
+L00910,3,hot water four hour keep hot,product,insulation,positive,medium,
+L00911,5,product shade darker picture looks awesome temperature keep water hot hours used far tested keeping hot,mixed,insulation,positive,medium,yes
+L00912,5,bottle smells keep water inside day overpriced type bottle,product,cleaning,negative,medium,yes
+L00913,1,useful long time want use minutes hour ok useful morethan hour,product,insulation,negative,medium,
+L00914,5,hot cold bottle good easy use carry easy clean durable also material long lasting design also good design functional stylish bottle easy carry around thanks comfortable grip lightweight construction overall water bottle fantastic buy practical durable well designed highly recommend anyone looking reliable water bottle,product,durability,positive,medium,
+L00916,2,paint bottle started peeling within week keep water cool,product,durability,negative,high,
+L00917,4,liked product alot loved soooooo muccchhhhhh,irrelevant,none,none,medium,
+L00919,4,awesome light weight design bottle fabulous,product,weight,positive,medium,
+L00920,2,cap steel broken within month poor quality please waste money,product,durability,negative,high,
+L00921,1,bottle caps good water leakage continuously,product,leakage,negative,high,
+L00922,1,worst quality hot hours trusted new brand failed,product,insulation,negative,high,
+L00923,5,best bottle realy copper best quality water bottle,product,durability,positive,low,yes
+L00924,3,main problem cooling duration ca keep water cool hrs like simple bottles,product,insulation,negative,medium,
+L00926,3,rubber present cover lead vacuum loose sometimes gets sticked opening,product,design_usability,negative,medium,
+L00927,3,despite written product box website flask keeps hot liquid hrs hot original reality hotness provided flask maximum hrs company test product producing nonsense statement,product,insulation,negative,medium,
+L00928,2,good milton big name price high according market price,product,value,negative,medium,
+L00929,1,bad bottle started leaking cap within month expected milton,product,leakage,negative,high,
+L00930,5,thank much amazing water bottle finally found desired liter water bottle per requirement please bring valuable products like best luck business,product,other,positive,medium,yes
+L00931,5,nice product one thing aomtimes slipping take fridge grip improve,product,design_usability,negative,medium,yes
+L00932,1,vaccum keep liquid hot outer body turns hot pour hot water jug,product,insulation,negative,medium,
+L00933,5,jar glass arrived excellent condition exactly described website thrilled quality bottle quality good strong happy thank flipkart buy go leakage,product,durability,positive,medium,
+L00934,1,carring handle side knob broken condition replaced thinking would mazor problem time rubber got loosen started leaking otherwise everything ok,product,durability,negative,medium,
+L00935,1,water hold cold hot minutes product bad worth product,product,insulation,negative,high,
+L00936,2,bottle color got faded within days use,product,durability,negative,high,
+L00938,3,shows correct temperature insulation extremely poor water stay cold one hour,product,insulation,negative,high,
+L00940,2,digital display temperature working properly waste product,product,other,negative,medium,yes
+L00941,5,quality insulted water bottle fantastic insulation also good completely leak proof design handy lite weight easy carry highly satisfied water bottle overall say true specs highly recommend,product,insulation,positive,high,
+L00944,5,water bottle looks cute design easily carry anywhere lightweight keeps water hot cold,product,weight,positive,medium,
+L00945,3,nice bottle possible please work cap bottle leak proof,product,leakage,negative,medium,
+L00946,5,original product nice product thanks flifcart,irrelevant,none,none,medium,
+L00947,3,writing review useing days bed experience milton bcz product mentioned hours insulation seriously guys used days insulation bed store boiled water pm morning open drink water totally shoked bcz water little cold boiled water cover coved completely send half cover,product,insulation,negative,medium,
+L00950,5,bottle superb looks aesthetic u carry nd also super handy,product,design_usability,positive,medium,
+L00951,5,colour bottle quality bottle good go guys,product,design_usability,positive,low,yes
+L00952,5,fast reliable service flipkart product good value money best buy,mixed,value,positive,medium,yes
+L00953,5,best quality small compact hot cold thermos bottle ideally good carry coffee tea beverages one person ml sufficient occupy much pace bag easy clean big wide mouth liquid stays hot white long hours,product,portability,positive,medium,
+L00954,1,without cap bottle falls water keeps dripping good bottle steel,product,leakage,negative,high,
+L00955,4,satisfied results product available hope working ok winter summer time thanks flipkart,product,insulation,positive,low,yes
+L00956,5,loved product good quality feasible keep water warm cold hours value money deal liked product,product,insulation,positive,medium,
+L00957,3,cap airtight notice leakage top overall quality design good expect leak proof one,product,leakage,negative,medium,
+L00958,5,nice jug l loved thank flipkart,irrelevant,none,none,medium,
+L00959,3,product average delivery man bad behaviour,mixed,other,neutral,medium,yes
+L00961,3,product looks thin light weight feels like poor quality,product,durability,negative,medium,
+L00962,5,size ideal office water bottle water also stays loooooonng time happy purchase,product,insulation,positive,medium,
+L00963,5,good quality leakage top shown picture,product,leakage,positive,medium,
+L00964,5,perfect flask bottle holding temperatures long,product,insulation,positive,high,
+L00965,2,writing today two months use bad thing nothing ordinary water bottle far hours even four hours hot disappointed selling ordinary bottles flask name cheating,product,insulation,negative,high,
+L00966,1,product smashed side good little quantity water,product,durability,negative,medium,
+L00967,1,bad product product purchasing loss money,irrelevant,none,none,medium,
+L00968,3,design good withstanding hot water hours mostly around hours withstand,product,insulation,positive,medium,
+L00969,2,metal body good quality design look feel good,product,durability,positive,low,yes
+L00970,2,one month hot water become cool hours,product,insulation,negative,medium,
+L00971,5,good deal good price recommend buy,product,value,positive,medium,
+L00972,2,product appropriate weight eg actual gm gm quality poor,product,weight,negative,medium,
+L00973,3,good show daily use hour hot water came normal temperature display damaged week,product,insulation,positive,low,yes
+L00976,3,searching steel bottle straw year old girl bottle found reasonable price better design bottle handle toddlers,product,design_usability,positive,medium,
+L00977,1,third class statisfy requested product return received,seller_delivery,none,none,medium,
+L00980,5,bottle excellent worth money packaging also excellent must buy bottle,mixed,value,positive,medium,yes
+L00981,2,waste money hold hotness also leakage cap worst product ever bought flipkart extremely disappointed,product,insulation,negative,medium,
+L00982,5,thank flipkart awesome product also thanks delivery brother,mixed,other,positive,low,yes
+L00983,5,packing product superb quality bottle cap bottle strong completely leak proof,mixed,leakage,positive,medium,yes
+L00984,1,water bottle stopped cooling within two months poor quality bottle,product,insulation,negative,high,
+L00985,3,go branded products like milton cello etc flask ca even keep things warm hours design wise superb feels premium job properly intended,product,insulation,negative,medium,
+L00988,1,worthy amount paid waste cap boken within days,product,durability,negative,high,
+L00989,1,work thermo flask like water bucket wastage money,product,insulation,negative,medium,
+L00991,1,water remain get room temperature warm insulation chances leakage high bad closure,product,insulation,negative,medium,
+L00992,4,everything ok one thing option choosing colour bottles,product,other,negative,medium,yes
+L00993,1,liked design thought might good enough like plastic bottles worth money good looking attractive bottles hard enough even single drop cm break use able daily life bad disappointing suggest buy worth,product,durability,negative,medium,
+L00994,5,pexpo bottle extremely good design made material stores water cold long time,product,insulation,positive,medium,
+L00995,2,paint goes within week getting hot hours,product,durability,negative,medium,
+L00997,1,recommend go branded one pathetic package quality,mixed,other,negative,medium,yes
+L00998,5,h hot cold product awesome useful thanks filipkart,product,insulation,positive,medium,
+L01000,1,product claims hr hot water keep hot least hrs also water leaks cap side,product,insulation,negative,medium,
