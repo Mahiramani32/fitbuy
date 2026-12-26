@@ -1,0 +1,209 @@
+item_id,review_type,aspect,sentiment,notes
+L00010,product,insulation,negative,fails to retain heat even for an hour; low confidence
+L00016,product,value,positive,good product and nice price; thanks flipkart
+L00019,mixed,insulation,positive,"aspect2=value;sentiment2=positive;good deal from flipcart, cold for hours"
+L00023,mixed,design_usability,neutral,aspect2=portability;sentiment2=neutral;actual bottle/cap size differs from image
+L00028,mixed,durability,positive,aspect2=seller_delivery;sentiment2=positive;good quality second purchase; thanks ekart
+L00032,product,insulation,negative,cold water retention poor after months; low confidence
+L00033,product,durability,positive,nice bottle and good quality; generic thank flipkart
+L00043,product,durability,negative,cheap plastic quality; low confidence
+L00044,product,durability,positive,"aspect2=portability;sentiment2=positive;good quality, useful for home and travel"
+L00052,product,value,positive,good product and value for money
+L00059,product,insulation,negative,insulated bottle water gets hot in an hour; low confidence
+L00099,product,insulation,negative,heat retention issue after three months; low confidence
+L00128,product,durability,negative,Telugu/slang review calling bottles thin/trash; low confidence
+L00155,mixed,design_usability,positive,aspect2=seller_delivery;sentiment2=positive;received cute color wanted
+L00161,product,durability,positive,quality could be better overall; low confidence
+L00172,mixed,durability,negative,aspect2=value;sentiment2=neutral;seems refurbished with black spots; ok price range
+L00196,mixed,insulation,negative,returned because thought insulated but received normal steel bottle
+L00203,product,other,positive,useful for daily hydration
+L00226,product,durability,negative,aspect2=design_usability;sentiment2=negative;black rubber band inside bottle; low confidence
+L00242,product,insulation,negative,fails to retain heat like a water bottle; low confidence
+L00289,mixed,cleaning,negative,aspect2=durability;sentiment2=negative;bad smell even after cleaning; seller match check
+L00306,product,design_usability,positive,matches background nicely
+L00317,product,insulation,negative,fails to keep water hot/cold; low confidence
+L00318,mixed,durability,negative,"aspect2=seller_delivery;sentiment2=negative;thin plastic bends easily, expensive; delivery time noted"
+L00324,seller_delivery,none,none,timely delivery and thanks flipkart; generic amazing product
+L00351,product,cleaning,negative,aspect2=durability;sentiment2=negative;smells bad and printed words fading; fake copy claim
+L00360,product,design_usability,negative,photo vs color mismatch; low confidence
+L00389,product,insulation,positive,"aspect2=durability;sentiment2=positive;copper plated bottle, amazing results for daily use"
+L00390,mixed,durability,positive,aspect2=seller_delivery;sentiment2=neutral;bottom rubber flaw noted vs image match
+L00391,product,insulation,negative,hot water issue; low confidence
+L00394,product,durability,negative,aspect2=portability;sentiment2=negative;size mismatch and bad quality on rinsing
+L00398,mixed,durability,negative,aspect2=seller_delivery;sentiment2=neutral;cap makes noise; assured seller note
+L00402,product,value,positive,aspect2=design_usability;sentiment2=neutral;painted steel bottle vs brand comparison
+L00404,product,leakage,negative,"aspect2=durability;sentiment2=negative;leaks during travel, replacement also defective"
+L00408,product,insulation,negative,cool bottle used for hot water; low confidence
+L00435,product,leakage,negative,liquid/lid issue; low confidence
+L00439,product,value,positive,nice product for the price range
+L00468,seller_delivery,none,none,packaging and delivery quality check note
+L00473,mixed,durability,positive,aspect2=seller_delivery;sentiment2=positive;good product quality; thanks flipkart
+L00482,product,durability,negative,copper color came off after a day
+L00496,mixed,durability,negative,"aspect2=value;sentiment2=negative;aspect2=seller_delivery;sentiment2=negative;bad quality, waste of money, seller note"
+L00512,product,value,negative,aspect2=durability;sentiment2=negative;conflicting ok/bad quality remarks
+L00551,product,cleaning,negative,bad smell even after cleaning
+L00556,mixed,insulation,positive,"aspect2=durability;sentiment2=positive;aspect2=seller_delivery;sentiment2=positive;matches image, stays hot for hours"
+L00577,product,durability,negative,worst quality despite good reviews
+L00583,product,design_usability,positive,aspect2=durability;sentiment2=positive;likes brand and looks
+L00604,mixed,durability,negative,"aspect2=seller_delivery;sentiment2=negative;bad quality, asks flipkart to check"
+L00620,product,durability,negative,aspect2=value;sentiment2=negative;poor quality and waste of money
+L00639,product,leakage,negative,aspect2=design_usability;sentiment2=positive;nice looking but leaks across orders
+L00673,product,value,positive,"aspect2=design_usability;sentiment2=positive;worth the rate, loved stickers"
+L00691,irrelevant,none,none,generic praise for bottle quality with no specific aspect detail
+L00745,product,other,negative,unclear complaint referencing recorded video; low confidence
+L00747,product,design_usability,positive,"looks good, not yet used"
+L00759,product,insulation,negative,hot water storage limitation; low confidence
+L00760,mixed,insulation,negative,wants to return; mentions hot/cold water use; low confidence
+L00761,product,durability,negative,"aspect2=value;sentiment2=negative;damaged piece, waste of money"
+L00782,mixed,value,positive,value for money; prompt Flipkart service
+L00828,product,insulation,negative,plastic taste/issue and fails to keep water hot for an hour; low confidence
+L00836,mixed,portability,positive,best quality; mentions bottle bag/delivery request; low confidence
+L00840,product,design_usability,positive,looks beautiful overall despite completely different color
+L00841,product,design_usability,positive,"attractive look, sister liked it"
+L00854,product,insulation,negative,smart LED bottle hot water only lasts seconds; low confidence
+L00876,product,design_usability,positive,aspect2=durability;sentiment2=positive;superb design and quality
+L00907,mixed,design_usability,positive,aspect2=durability;sentiment2=positive;likes design/color/quality; arrived on time
+L00911,product,insulation,positive,aspect2=design_usability;sentiment2=positive;keeps water hot for hours; shade darker than picture
+L00933,mixed,durability,positive,"aspect2=leakage;sentiment2=positive;strong glass bottle, no leakage; arrived in excellent condition as described"
+L00934,mixed,leakage,negative,"aspect2=durability;sentiment2=negative;broken carrying handle knob, replaced, rubber loosened and started leaking"
+L00955,irrelevant,none,none,generic satisfaction and thanks flipkart; no specific aspect detail
+L00992,product,design_usability,neutral,"everything ok, wishes for color choice option"
+L00997,mixed,durability,negative,recommends branded one; pathetic package quality
+L00008,product,insulation,negative,"aspect2=design_usability;sentiment2=negative;stays hot for hours, but plastic cap burns and imparts taste to water"
+L00025,product,value,negative,aspect2=portability;sentiment2=negative;size too small for claimed capacity; price too high
+L00027,mixed,value,negative,"aspect2=durability;sentiment2=positive;good product quality, but seller cheating on actual price vs shown discount"
+L00029,product,design_usability,positive,easy to monitor water intake
+L00050,product,portability,positive,"aspect2=design_usability;sentiment2=positive;cool look, easy to carry, good lock safety feature"
+L00074,product,insulation,positive,aspect2=durability;sentiment2=positive;aspect2=design_usability;sentiment2=positive;hot/cold bottle with good material and look
+L00078,product,cleaning,negative,sulphur-like smell/taste when using bottle
+L00081,product,insulation,positive,"aspect2=durability;sentiment2=positive;aspect2=cleaning;sentiment2=positive;aspect2=design_usability;sentiment2=positive;keeps drinks hot/cold hours, durable, easy wide-mouth cleaning, sleek design"
+L00096,product,cleaning,negative,aspect2=durability;sentiment2=positive;chemical-like smell; stainless steel quality good
+L00100,product,value,positive,"aspect2=durability;sentiment2=positive;aspect2=design_usability;sentiment2=positive;good range, quality, stylish design, value for money"
+L00123,mixed,insulation,positive,"aspect2=design_usability;sentiment2=positive;aspect2=value;sentiment2=positive;received orange instead of blue (happy with color), price/seller notes, keeps water cold hours"
+L00151,product,portability,positive,"aspect2=design_usability;sentiment2=positive;handy, sleek aesthetic BPA-free plastic"
+L00167,product,leakage,negative,"aspect2=portability;sentiment2=negative;aspect2=value;sentiment2=negative;cap not closed properly, small size, waste of money"
+L00170,product,durability,negative,"aspect2=design_usability;sentiment2=negative;squeezes/dents on one fall, difficult to open/close lid"
+L00176,product,design_usability,negative,top edges not properly molded/sharp for children
+L00182,mixed,design_usability,positive,aspect2=seller_delivery;sentiment2=positive;secure packaging and reliable handling; premium feel
+L00190,product,durability,positive,"aspect2=design_usability;sentiment2=positive;aspect2=portability;sentiment2=positive;aspect2=value;sentiment2=positive;best quality, design, lightweight, worth buying, good size"
+L00197,product,insulation,negative,"wanted multi-layer jug, got single-layer; low confidence"
+L00206,product,portability,positive,"aspect2=durability;sentiment2=positive;superb overall, size slightly small"
+L00213,product,insulation,positive,"aspect2=leakage;sentiment2=positive;aspect2=cleaning;sentiment2=positive;aspect2=portability;sentiment2=positive;compact, leakproof, easy wash, keeps hot/cold hours"
+L00224,product,insulation,negative,"aspect2=durability;sentiment2=negative;aspect2=value;sentiment2=negative;water got hot in minutes, thin, waste of money"
+L00225,product,durability,positive,comfortable stainless steel bottle; generic thanks
+L00228,product,durability,positive,aspect2=value;sentiment2=positive;scratch-proof/nice product for price segment
+L00232,seller_delivery,none,none,returned small bottle; Flipkart replaced immediately with great customer service
+L00233,product,leakage,positive,"aspect2=value;sentiment2=positive;aspect2=insulation;sentiment2=positive;lowest price, leakproof, stores cold/warm water"
+L00270,product,durability,negative,"aspect2=weight;sentiment2=positive;aspect2=value;sentiment2=neutral;poor quality vs plastic, lightweight, ok value"
+L00302,product,weight,negative,aspect2=design_usability;sentiment2=negative;heavy; opening/closing problem
+L00304,mixed,durability,negative,"aspect2=value;sentiment2=positive;aspect2=seller_delivery;sentiment2=negative;one side slightly bent on delivery; bag included, good value"
+L00305,product,insulation,positive,"aspect2=cleaning;sentiment2=positive;aspect2=portability;sentiment2=positive;stays hot/cold long, easy clean, fits bag"
+L00309,product,insulation,positive,"aspect2=durability;sentiment2=positive;aspect2=value;sentiment2=positive;durable, keeps water warm/cold, affordable"
+L00331,product,portability,positive,"great to carry, perfect size for water intake"
+L00339,product,design_usability,positive,"aspect2=leakage;sentiment2=positive;new design/look, totally leak proof"
+L00355,product,durability,negative,"bad buy, recommends Treo over Borosil quality"
+L00359,product,durability,negative,white plastic rubber cover is loose and drops
+L00365,product,value,negative,"aspect2=durability;sentiment2=negative;feels cheap, better bottles for less price"
+L00376,product,insulation,positive,"aspect2=durability;sentiment2=positive;aspect2=leakage;sentiment2=positive;keeps water hot/cold, no dents or leakage, reasonable price"
+L00386,product,durability,positive,"aspect2=portability;sentiment2=positive;pure copper lacquer-coated, top-notch craftsmanship, good size"
+L00387,mixed,value,negative,"aspect2=seller_delivery;sentiment2=negative;costly, needs to improve packaging"
+L00403,product,value,positive,"aspect2=weight;sentiment2=positive;aspect2=leakage;sentiment2=positive;value for money, lightweight, leak proof"
+L00411,product,durability,negative,color/design are temporary
+L00429,product,insulation,positive,"aspect2=portability;sentiment2=positive;aspect2=design_usability;sentiment2=positive;cute sipper, easy carry handle, keeps hot/cold long"
+L00448,product,insulation,negative,"aspect2=design_usability;sentiment2=positive;aspect2=leakage;sentiment2=positive;looks good, leak proof, drawback is temperature retention"
+L00457,mixed,value,positive,"aspect2=seller_delivery;sentiment2=negative;good product worth buying, but delivery was slow"
+L00459,product,insulation,neutral,"aspect2=design_usability;sentiment2=positive;aspect2=portability;sentiment2=positive;looks better and handy, but average temp retention vs Milton/Cello"
+L00464,product,leakage,positive,"aspect2=design_usability;sentiment2=positive;luxurious look, good grip, no leakage"
+L00465,product,durability,neutral,"aspect2=portability;sentiment2=positive;decent quality for travel, could be better"
+L00469,product,design_usability,negative,"aspect2=insulation;sentiment2=positive;keeps temp long, but tap is too tight and might break"
+L00476,product,value,positive,"aspect2=design_usability;sentiment2=positive;aspect2=durability;sentiment2=positive;good color, value for money, good quality"
+L00481,product,cleaning,negative,"aspect2=leakage;sentiment2=positive;aspect2=weight;sentiment2=positive;aspect2=design_usability;sentiment2=positive;lightweight, nice design, no leakage, but steel smell persists"
+L00491,product,value,positive,"aspect2=design_usability;sentiment2=positive;value for money, phone holder as shown"
+L00493,mixed,durability,positive,"aspect2=seller_delivery;sentiment2=positive;good quality sipper, excellent Flipkart service"
+L00503,mixed,design_usability,positive,"aspect2=durability;sentiment2=positive;aspect2=seller_delivery;sentiment2=positive;nice design, good quality, on-time Flipkart delivery"
+L00521,product,insulation,negative,steel body heats up outside when hot water is added; low confidence
+L00536,product,design_usability,neutral,"aspect2=leakage;sentiment2=positive;plastic flip-top cap concern with hot water, overall ok"
+L00546,product,durability,positive,"aspect2=design_usability;sentiment2=positive;aspect2=portability;sentiment2=positive;aspect2=leakage;sentiment2=positive;aspect2=cleaning;sentiment2=positive;good plastic quality, stylish, handle, easy carry, leakproof, easy clean"
+L00553,product,durability,positive,"aspect2=design_usability;sentiment2=neutral;super quality, notes different color"
+L00569,product,leakage,negative,"aspect2=durability;sentiment2=negative;cap breakable, water leakage, bad quality"
+L00574,product,durability,negative,loose cap does not fit bottle properly; waste
+L00576,mixed,insulation,positive,"aspect2=durability;sentiment2=positive;aspect2=seller_delivery;sentiment2=positive;durable, keeps water hot long, good delivery person"
+L00586,mixed,durability,positive,"aspect2=seller_delivery;sentiment2=negative;amazing material, gave 3 stars because packing was not good"
+L00588,product,insulation,positive,nice quality hot/cold water bottle
+L00632,product,insulation,neutral,condensation/moisture at top side when cold/heat effect releases
+L00646,product,weight,negative,"aspect2=durability;sentiment2=negative;color removes/scratches, heavy"
+L00647,product,design_usability,positive,"aspect2=durability;sentiment2=positive;aspect2=weight;sentiment2=positive;classic stylish look, high quality copper, lightweight, durable"
+L00649,product,insulation,positive,"aspect2=durability;sentiment2=positive;aspect2=design_usability;sentiment2=positive;sturdy, maintains temperature, good design"
+L00655,product,portability,positive,"aspect2=durability;sentiment2=positive;aspect2=design_usability;sentiment2=positive;excellent quality, useful for winter travel, premium finishing"
+L00675,product,insulation,negative,"aspect2=design_usability;sentiment2=positive;good design, but water heating/insulation issue (1*)"
+L00689,product,design_usability,negative,plastic cap parts colored like copper not fitting properly
+L00692,product,leakage,positive,"aspect2=value;sentiment2=positive;aspect2=design_usability;sentiment2=positive;value for money, nice design, leak proof"
+L00694,product,design_usability,positive,"aspect2=weight;sentiment2=positive;beautiful design, lightweight to use"
+L00705,mixed,portability,positive,"aspect2=durability;sentiment2=positive;aspect2=seller_delivery;sentiment2=positive;nice quality, nice size, fast delivery"
+L00711,product,weight,negative,aspect2=insulation;sentiment2=positive;little bit heavy; keeps cold/hot water for hours
+L00730,product,durability,neutral,"super flask quality, rubber inside comment; low confidence"
+L00748,product,insulation,positive,"aspect2=weight;sentiment2=positive;aspect2=design_usability;sentiment2=positive;aspect2=cleaning;sentiment2=positive;lightweight, nice design, keeps water cool, easy clean"
+L00757,product,leakage,negative,"aspect2=durability;sentiment2=negative;aspect2=value;sentiment2=negative;water leakage, fragile top glass broke first day, waste of money"
+L00766,product,portability,positive,"aspect2=insulation;sentiment2=positive;aspect2=design_usability;sentiment2=positive;aspect2=durability;sentiment2=positive;good quality, hot/cold, cute small size fits tiffin"
+L00771,product,value,positive,"aspect2=design_usability;sentiment2=positive;aspect2=portability;sentiment2=positive;cute, handy, worth money, fine quality"
+L00774,mixed,portability,positive,"aspect2=seller_delivery;sentiment2=positive;perfect size Milton thermosteel, good Flipkart packaging/delivery"
+L00776,product,insulation,positive,"aspect2=durability;sentiment2=positive;aspect2=design_usability;sentiment2=positive;good material, hot coffee lasts longer, liked straw"
+L00783,mixed,durability,negative,aspect2=seller_delivery;sentiment2=negative;poor product quality and low quality zipper bag packing
+L00789,product,durability,negative,"aspect2=leakage;sentiment2=positive;aspect2=portability;sentiment2=positive;good size, leak proof, but lid cracked after days"
+L00794,product,value,positive,"aspect2=durability;sentiment2=positive;amazing quality, worth the price"
+L00799,mixed,durability,positive,aspect2=seller_delivery;sentiment2=positive;good bottle quality; good Flipkart services
+L00813,product,durability,positive,"aspect2=portability;sentiment2=positive;aspect2=design_usability;sentiment2=positive;aspect2=leakage;sentiment2=positive;durable, easy carry, nice color, leak proof"
+L00820,product,insulation,positive,"aspect2=durability;sentiment2=positive;aspect2=cleaning;sentiment2=positive;aspect2=design_usability;sentiment2=positive;sturdy, firm lid, keeps tea/coffee hot long, easy to clean"
+L00832,product,value,positive,"aspect2=cleaning;sentiment2=positive;aspect2=design_usability;sentiment2=positive;true value for money, easy washable, fine design"
+L00834,product,cleaning,negative,"aspect2=design_usability;sentiment2=negative;black color bad, washing issue; low confidence"
+L00835,product,durability,negative,"aspect2=design_usability;sentiment2=negative;scratches/damage, straw doesn't fit"
+L00837,product,value,positive,"aspect2=weight;sentiment2=negative;aspect2=leakage;sentiment2=positive;aspect2=design_usability;sentiment2=positive;low price, stores lots of water, nice colors, leak proof, bit heavy"
+L00842,product,value,positive,"aspect2=durability;sentiment2=positive;aspect2=design_usability;sentiment2=positive;amazing quality, multicolor, value for money deal"
+L00843,product,value,positive,"aspect2=durability;sentiment2=positive;aspect2=design_usability;sentiment2=positive;good quality, good looking, value for money"
+L00857,product,insulation,negative,"aspect2=design_usability;sentiment2=positive;matches picture/color, but does not stay hot long"
+L00865,mixed,value,negative,aspect2=design_usability;sentiment2=neutral;aspect2=seller_delivery;sentiment2=negative;received different color than ordered; bit pricey
+L00875,product,value,positive,"aspect2=design_usability;sentiment2=positive;good product, nice looking, low price"
+L00883,mixed,value,positive,"aspect2=seller_delivery;sentiment2=negative;good packaging/condition, disappointed slightly, good worth money"
+L00944,product,insulation,positive,"aspect2=design_usability;sentiment2=positive;aspect2=portability;sentiment2=positive;aspect2=weight;sentiment2=positive;cute design, easy carry, lightweight, keeps hot/cold"
+L00953,product,insulation,positive,"aspect2=portability;sentiment2=positive;aspect2=cleaning;sentiment2=positive;aspect2=durability;sentiment2=positive;small compact, fits bag, easy clean wide mouth, keeps hot long hours"
+L00962,product,insulation,positive,"aspect2=portability;sentiment2=positive;ideal office size, stays hot/cold a long time"
+L00983,mixed,leakage,positive,"aspect2=durability;sentiment2=positive;aspect2=seller_delivery;sentiment2=positive;superb packing, strong cap, completely leak proof"
+L00994,product,insulation,positive,"aspect2=design_usability;sentiment2=positive;aspect2=durability;sentiment2=positive;good design/material, stores cold water long time"
+L00042,product,insulation,negative,"poor insulation, heat felt on external surface"
+L00054,product,durability,positive,"aspect2=design_usability;sentiment2=neutral;good quality overall, color a bit dark"
+L00063,product,durability,negative,"aspect2=cleaning;sentiment2=neutral;aspect2=design_usability;sentiment2=neutral;getting dents, taste change noted (expected for copper)"
+L00075,product,insulation,negative,stopped staying warm after two months
+L00092,product,design_usability,negative,"aesthetic look, but straw is a little complicated to use"
+L00115,product,insulation,negative,fails to keep tea/milk hot for an hour (1*); low confidence
+L00129,product,cleaning,positive,does not change taste of tea; helpful for tea stalls
+L00156,product,value,neutral,aspect2=durability;sentiment2=neutral;plastic coating as expected for value
+L00173,product,insulation,negative,aspect2=weight;sentiment2=positive;1* rating suggests poor hot retention despite lightweight
+L00193,product,design_usability,positive,"aspect2=leakage;sentiment2=positive;aspect2=value;sentiment2=positive;good color/value, no leakage problem (5*)"
+L00227,product,insulation,neutral,"aspect2=portability;sentiment2=positive;normal hot/cold, good for school child"
+L00271,product,durability,negative,"bottle quality good, but poor quality handling strip"
+L00332,product,durability,negative,"aspect2=design_usability;sentiment2=negative;cheap plastic feel, does not look premium as on website"
+L00345,product,design_usability,neutral,"aspect2=durability;sentiment2=positive;good quality, cap removable/tight fit"
+L00361,product,insulation,neutral,hot drinks become warm after hours
+L00425,product,leakage,negative,"aspect2=durability;sentiment2=positive;good quality, water leakage problem"
+L00427,product,insulation,negative,short-period heat retention defect for tea pot (2*)
+L00450,product,insulation,positive,"keeps water hot well, temp drops slightly after hours"
+L00454,product,insulation,negative,does not hold heat well (1*); low confidence
+L00497,product,durability,neutral,aspect2=design_usability;sentiment2=neutral;average body hardness; silicon ring inside cap noted
+L00513,product,insulation,negative,"aspect2=leakage;sentiment2=negative;aspect2=value;sentiment2=negative;poor heat retention, leakage, costly vs popular brands"
+L00626,product,insulation,neutral,"single-wall normal steel bottle, not thermal"
+L00654,product,insulation,neutral,single-layer steel bottle rather than insulated
+L00668,product,insulation,negative,poor hot water retention and display issue (1*)
+L00699,product,portability,neutral,"nice products, waiting for larger volume option"
+L00707,product,value,negative,poor value for money (1*); low confidence
+L00731,product,value,negative,high price/rates for quality (1*); low confidence
+L00743,product,other,positive,"good flasks, notes made in China"
+L00756,product,insulation,neutral,normal hot/cold work for hours
+L00795,product,weight,positive,"good one, suggests adding little weight to base"
+L00814,product,leakage,positive,"aspect2=portability;sentiment2=neutral;perfect for indoor use, slightly less leak-proof than traditional round-cap bottles for rough outdoor backpacks"
+L00849,mixed,durability,positive,"aspect2=seller_delivery;sentiment2=negative;good product overall, very poor Flipkart packaging unsuitable for gifting"
+L00870,product,insulation,neutral,"keeps water hot for some hours, otherwise keeps warm"
+L00890,product,insulation,negative,fails to keep water hot/cold beyond an hour or two (1*)
+L00913,product,insulation,negative,"not useful for long-time retention, only okay for minutes/an hour (1*)"
+L00957,product,leakage,negative,"aspect2=durability;sentiment2=positive;aspect2=design_usability;sentiment2=positive;overall quality/design good, but cap is not airtight and leaks from top"
+L00963,product,leakage,positive,"aspect2=durability;sentiment2=positive;aspect2=design_usability;sentiment2=positive;good quality, no leakage from top, as shown in picture (5*)"
+L00973,product,durability,negative,aspect2=insulation;sentiment2=negative;display damaged in a week; hot water drops to normal temperature in an hour

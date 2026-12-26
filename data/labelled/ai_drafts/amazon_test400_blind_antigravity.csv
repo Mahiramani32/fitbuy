@@ -1,0 +1,401 @@
+sentence_id,sentence,sentence_type,aspect,sentiment,notes
+AS0001,I feel this sleeve protects it that much.,irrelevant,none,none,"about a protective sleeve accessory, not the bottle itself"
+AS0002,It’s the first time I have actually drank my required amount of water.,irrelevant,none,none,"personal hydration outcome, no specific product aspect"
+AS0003,I received the brushed again and it even says reflect on the stamped underside but it's clearly not reflective...,product,design_usability,negative,received brushed finish stamped reflect but not reflective
+AS0004,"Came with two lids, basic straw opening lid and a slider.",product,design_usability,neutral,came with two lid types
+AS0005,According to the wash instructions included in the packaging it should be hand washed only.,product,cleaning,neutral,hand wash only instruction
+AS0006,Completely useless product.,irrelevant,none,none,generic
+AS0007,I've dropped my bottle a number of times (I'm pretty clumsy!) and I've only acquired a couple few small cracks.,product,durability,positive,"dropped multiple times, only small cracks"
+AS0008,"Then, when you fold it, and it begins to thaw, it will stick to itself and you get fuzzy mess.",,,,ambiguous
+AS0009,"It doesn't fit into my husband's car cup holders either, so it's a bummer, but it's still a good water bottle.",product,portability,negative,does not fit car cup holders
+AS0010,"I own more than 6 other bottles, varying from the sport kind to stainless to other hard plastic bottles, but this one has not met expectations.",irrelevant,none,none,generic disappointment without aspect
+AS0011,I like a gravity-fed water bottle.,product,other,positive,prefers gravity-fed water bottle
+AS0012,"However, it won't mount in some other places, like the front fork.",irrelevant,none,none,about bike fork mounting accessory/cage
+AS0013,I have the 26oz water bottle and these filters will fit in the straw but they don’t fit correctly.,product,other,negative,filter attachment fit issue with straw
+AS0014,I love Camelbak for the most part.,irrelevant,none,none,generic
+AS0015,"But she keeps complaining about an ugly smell, and she can't stand drinking drom it, unless I take the lid off...",product,cleaning,negative,ugly smell makes it unpleasant to drink from
+AS0016,I should have listened to the reviews.,irrelevant,none,none,generic
+AS0017,"BPA free lids, stainless is perfect for on the go, no breaking if you drop it, easy to clean, safe .",product,other,positive,"aspect2=durability;sentiment2=positive;BPA-free, stainless, no breaking, easy clean"
+AS0018,"I saw it in the photos, but didn’t realize it was part of the package.",irrelevant,none,none,no context about what item/feature
+AS0019,Very comfortable to drink through the opening .,product,design_usability,positive,comfortable drinking opening
+AS0020,"I am terrible at keeping track of things like the time I spend exercising and what I eat/drink throughout the day and I had noticed that I had some days where I just didn't feel well, seemingly by no fault of my own.",irrelevant,none,none,unrelated personal background
+AS0021,"I haven't been out on a rainy day yet to test it, but if it doesn't work, I am not going to buy another bottle to go through it again.",irrelevant,none,none,unclear product context (rainy day test)
+AS0022,I have ordered tops before and they worked fine but these aren’t as good.,product,other,negative,replacement tops not as good as previous ones
+AS0023,The style of the bottle is a 5.,product,design_usability,positive,
+AS0024,After a week or so I found that the dripping stopped.,product,leakage,positive,dripping stopped
+AS0025,"Without it, it will dribble all over you.",product,leakage,negative,dribbles all over without accessory/part
+AS0026,I have 8 different bottles in various color and sizes.,irrelevant,none,none,personal collection statement
+AS0027,"Maybe I should stop drinking CL, I dunno.",irrelevant,none,none,unrelated comment
+AS0028,Gift for my son goin off to college.,irrelevant,none,none,gifting context only
+AS0029,Part of the problem is they are only .12g plastic bbs and just don't do well because of that.,irrelevant,none,none,not a bottle (airsoft BBs)
+AS0030,"This was the perfect water bottle, until the clasp on the lid broke.",product,durability,negative,lid clasp broke
+AS0031,Would be great for college students!,irrelevant,none,none,generic audience statement
+AS0032,He takes it with him to the farm and having a holder to keep his thermoses where he can easily find it makes it a joy.,irrelevant,none,none,about a thermos holder accessory
+AS0033,Fantastic buy since this item is at least 10 dollars cheaper.,product,value,positive,cheaper by $10
+AS0034,I don't like the circular ring because it kind of digs/cuts into your fingers if you hold it by there.,product,design_usability,negative,ring handle digs into fingers
+AS0035,I contacted the manufacturer and they replaced my bottle.,seller_delivery,none,none,manufacturer replacement
+AS0036,"Overall great Infuser water bottle I really like the carrying handle and it has great durability, medium thickness to help make it light weight, I will definitely purchase more of these!",product,portability,positive,"aspect2=durability;sentiment2=positive;carrying handle, durability, lightweight"
+AS0037,"You can tighten it, but it takes several seconds and some technique, whereas on any other bottle it is maybe a second and practically zero effort.",product,design_usability,negative,hard/slow to tighten
+AS0038,This bottle is spill proof and has a decent lid.,product,leakage,positive,aspect2=design_usability;sentiment2=positive
+AS0039,This bottle has a soft silicon straw that is great.,product,design_usability,positive,soft silicone straw
+AS0040,Really didn't fit any retail water bottles very well.,irrelevant,none,none,about a holder/accessory fitting retail bottles
+AS0041,Happy this is Made in the USA!,product,other,positive,Made in the USA
+AS0042,There are better options out there.,irrelevant,none,none,generic
+AS0043,"However, like other users have posted mine leaks out of the top when I try to drink out of it.",product,leakage,negative,leaks out top while drinking
+AS0044,I sprayed Zeiss on one lens and this crap on the other lens and this stuff immediately fogged up while the Zeiss coated lens lasted through a 2 hour workout.,irrelevant,none,none,not a bottle (anti-fog lens spray)
+AS0045,I ordered him a Klean Kanteen.,irrelevant,none,none,order mention only
+AS0046,"Not a crack, and not even a scratch.",product,durability,positive,no cracks or scratches
+AS0047,NOT my kind of water bottle.,irrelevant,none,none,generic
+AS0048,Four stars but only after customization.,irrelevant,none,none,generic rating note
+AS0049,"The plastic bottle is really firm, so you can't squeeze it in your hand well while running.",product,design_usability,negative,too firm to squeeze while running
+AS0050,", no leaks for a clumsy old man like me.",product,leakage,positive,no leaks
+AS0051,"I assumed Kavu would stand by their product, but I was wrong.",seller_delivery,none,none,brand customer service/warranty disappointment
+AS0052,"Lid seals well, no leaks even if the bottle is carried upside down or sideways in a bag, and it keeps everything cold for the hot days.",product,leakage,positive,aspect2=insulation;sentiment2=positive
+AS0053,These bottles are easy and quick!,product,design_usability,positive,easy and quick
+AS0054,It’s up to the user to tie a knot to secure the rope on the end of the weight meaning the possibility exists the knot comes loose and the weight sails across the room.,irrelevant,none,none,not a bottle (rope/weight equipment)
+AS0055,I put the bottle upside-down on the bottom and the plastic top on the top rack of the dishwasher.,product,cleaning,neutral,dishwasher placement note
+AS0056,My newest one started leaking day one.,product,leakage,negative,leaked day one
+AS0057,And it comes in this lovely box with beautiful paper inside.,seller_delivery,none,none,nice packaging box
+AS0058,I really like the capCap.,product,design_usability,positive,likes capCap lid
+AS0059,"So, I tried to email the Contigo people via the method of contact on their website and I didn't hear anything back from them.",seller_delivery,none,none,unresponsive customer service
+AS0060,"Now, you need to understand a couple of things about me: 1.",irrelevant,none,none,introductory filler
+AS0061,"A few days later, I received an email saying that my ""ticket"" had been resolved and closed, but I had never received a response from my original email.",seller_delivery,none,none,support ticket closed without reply
+AS0062,"It's easy to clean and has a nice wide mouth, making pouring your cold beverage easy.",product,cleaning,positive,aspect2=design_usability;sentiment2=positive;wide mouth
+AS0063,"I actually love the strap, comes in handy at the gym and when your hands are full.",product,portability,positive,carry strap handy at gym
+AS0064,That includes all of the protective sleeve and worst yet was the silicone flip cap.,product,design_usability,negative,protective sleeve and silicone flip cap bad
+AS0065,Then we have the problem of the flip top itself.,product,design_usability,negative,problem with flip top
+AS0066,"The bottle is small - 17 ounces is a lot smaller than I thought it was, but still holds enough water for a short excursion.",product,portability,neutral,aspect2=other;sentiment2=positive;17 oz smaller than expected but enough
+AS0067,Also nice for hiking/exercising when I don’t feel like lugging my big 32 oz.,product,portability,positive,good size for hiking/exercising
+AS0068,This this thing is huge though.,product,portability,neutral,size observation
+AS0069,I can even use the ID pocket for my transit card and tap the vest area with the card to enter the turnstiles.,irrelevant,none,none,not a bottle (running vest pocket)
+AS0070,I can't figure out where it leaks from but there is definitely a leak since by bag always gets wet if I have that bottle filled.,product,leakage,negative,leaks inside bag
+AS0071,The bottle is nicely made.,product,durability,positive,nicely made
+AS0072,What a ridiculous device.,irrelevant,none,none,generic
+AS0073,It did not come off by wiping it down and only was removed after soaking it in bleach.,product,cleaning,negative,stain/residue required soaking in bleach
+AS0074,These are the cutest but worst water bottles I've ever used.,product,design_usability,positive,aspect2=other;sentiment2=negative;worst water bottles overall
+AS0075,I just finished opening and examining every piece of this boxed item.,irrelevant,none,none,unboxing status only
+AS0076,The size is perfect for their small hands.,product,portability,positive,good size for small hands
+AS0077,"Buy it, you won't be disappointed",irrelevant,none,none,generic
+AS0078,The bottle is pretty basic.,irrelevant,none,none,generic
+AS0079,This infuser also comes with a little recipe book as to which fruits you can combine and how it promotes your health.,product,other,positive,includes fruit infuser recipe book
+AS0080,But I got a heck of a surprise when I tried to drink out of it the first time.,irrelevant,none,none,incomplete/vague teaser
+AS0081,This set of two bottles cost less than one of the others companies.,product,value,positive,set of two cheaper than competitor
+AS0082,"Seems like a good idea, but the plastic on the water bottle is fragile and the bottom developed a hole quickly just from wear.",product,durability,negative,fragile plastic developed a hole
+AS0083,"I usually sip for several hours on a cup of tea (hot) and this keeps it hot long enough to still be drinkable when I get to the bottom, as well as preventing leaks (yes it's been knocked over before) which makes it a winner for me!",product,insulation,positive,aspect2=leakage;sentiment2=positive
+AS0084,"These things take a beating, too!!!",product,durability,positive,takes a beating
+AS0085,I had a plastic Contigo bottle before this one and it leaked after a week and this one does not leak!,product,leakage,positive,does not leak
+AS0086,I have also talked to others with this water bottle and they experience the same thing.,irrelevant,none,none,vague reference to other reviewers
+AS0087,"But when I opened it to drink, it was amazingly still VERY cold.",product,insulation,positive,still very cold
+AS0088,I love this water flasks.,irrelevant,none,none,generic
+AS0089,For better or worse 1050 makes the bag noticeable heavy even when empty.,irrelevant,none,none,not a bottle (bag weight)
+AS0090,THEY WILL NOT LEAVE YOU ALONE!!!,irrelevant,none,none,unclear/off-topic
+AS0091,"That works, but I feel it should have a slide with more grip to prevent this from happening.",product,design_usability,negative,needs slide with more grip
+AS0092,"It’s a bit pricey but if you don’t loose it, it’s worth it.",product,value,positive,pricey but worth it
+AS0093,"If yours is leaking check the seal, it's a quick fix.",product,leakage,neutral,tip about checking seal for leaking
+AS0094,"It did slip a little as others reported but when you have more gut than butt like I do, that is to be expected.",irrelevant,none,none,not a bottle (belt/pack fit)
+AS0095,"Nice, sturdy and attractive water bottle carrier, great for walking.",irrelevant,none,none,about a bottle carrier accessory
+AS0096,Straw was a bit odd to figure out at first but it doesn't click in or anything.,product,design_usability,negative,"straw doesn't click in, odd to figure out"
+AS0097,I even put my 20oz water bottle inside.,irrelevant,none,none,not a bottle (bag holding a bottle)
+AS0098,I love that the carrying case has a handle and really helps to protect the bottle since it is glass.,irrelevant,none,none,about carrying case accessory protecting glass bottle
+AS0099,"I'm also very happy that they had my favorite color of Blue and it will always encourage me to drink more water every hour, on the hour!",product,design_usability,positive,favorite blue color
+AS0100,"Leaked all over my shirt before a tennis game, not a princess, but don’t like to look like a slob and they are not inexpensive.",product,leakage,negative,"aspect2=value;sentiment2=negative;leaked on shirt, expensive"
+AS0101,I am not paying that much for a sipper.,product,value,negative,too expensive for a sipper
+AS0102,They rudely brushed me off and basically said that the problem was between Amazon and myself and they were unwilling to be of any help.,seller_delivery,none,none,rude customer support deflecting to Amazon
+AS0103,"Another thing is unless the cap is screwed on just right, it leaks.",product,leakage,negative,leaks unless cap screwed on just right
+AS0104,These water bottles used to be my favorite but now I would not buy them again as the quality has gone down so much.,product,durability,negative,quality gone down
+AS0105,It seals completely and absolutely does not leak one bit.,product,leakage,positive,"seals completely, zero leaks"
+AS0106,"It doesn't matter how much liquid you have in it, it will still shoot out at your.",product,leakage,negative,liquid shoots out
+AS0107,"I have to double check the seal every time I wash and fill, otherwise we get water everywhere.",product,leakage,negative,seal must be double-checked to avoid spilling
+AS0108,Mine smelled like cherry soda.,product,cleaning,negative,smelled like cherry soda
+AS0109,The bottle slipped off my hand the first time I went running with it and broke.,product,durability,negative,slipped and broke first run
+AS0110,Great carrying versatility.,product,portability,positive,carrying versatility
+AS0111,It leaks all the time because they were too cheap to add a decent gasket to the lid or a better sealing system.,product,leakage,negative,leaks due to cheap gasket/seal
+AS0112,Got this to keep my phone and wallet dry.,irrelevant,none,none,not a bottle (waterproof pouch/bag)
+AS0113,"So you will need to make sure that you have a bottle brush, and purchase one separately if necessary.",product,cleaning,neutral,requires bottle brush sold separately
+AS0114,That was the main reason I bought it.,irrelevant,none,none,no context
+AS0115,This bottle can keep your water ice cold in 3 days of 102+ degrees.,product,insulation,positive,ice cold for 3 days
+AS0116,"this might work on yeti, but it don't work on at least two other Chinese tumblers",product,portability,negative,lid/accessory does not fit other tumblers
+AS0117,I don't know what the deal with these bottles is.,irrelevant,none,none,vague complaint
+AS0118,I purchased the 32 ounce one so I can fill it up twice during the day.,product,other,neutral,32 oz capacity usage note
+AS0119,The Honey program is free and often offers coupons on other sites that helps to reduce the total cost of your purchase.,irrelevant,none,none,about Honey coupon extension
+AS0120,"The water they have at camp is not filtered, so I'm glad I can easily provide him a way to get fresh clean filtered water for drinking.",product,other,positive,filtered clean water at camp
+AS0121,Held up really well to a full load of icewater and bottles and cans of booze.,irrelevant,none,none,not a bottle (cooler/ice chest)
+AS0122,"I was looking forward to having this bottle,.but the bottle changes the taste if the water as if unfiltered well water was used.",product,other,negative,changes taste of water
+AS0123,"The mouth piece is also really awkward hard plastic, I bumped my teeth on it twice and both times I clutched my mouth in pain.",product,design_usability,negative,awkward hard plastic mouthpiece
+AS0124,This tumbler cup is perfect for me...I like hot and cold drinks and I like that I can have 1 cup to do it all.,product,insulation,positive,handles both hot and cold drinks
+AS0125,"It kept my water very cold for a long time, I can't speak to keeping liquids hot.",product,insulation,positive,kept water cold long time
+AS0126,Doesn't get better than that!,irrelevant,none,none,generic
+AS0127,"Not much, but it does it's job well.",irrelevant,none,none,generic
+AS0128,"I love the teal color, and it's already survived a couple small drops.",product,design_usability,positive,aspect2=durability;sentiment2=positive
+AS0129,"Only complaint is water bladder is a bit of a struggle to get inserted with water in it, even without water it's a bit tough.",irrelevant,none,none,about hydration bladder/pack insertion
+AS0130,This make its so easy to stay on track all day.,irrelevant,none,none,generic motivation statement
+AS0131,She's little so he doesn't need a big bag to take to the meets.,irrelevant,none,none,not a bottle (bag size)
+AS0132,My son is unhappy with this bottle.,irrelevant,none,none,generic dissatisfaction
+AS0133,"I have had bottles that leak after a short time, this one seems to be better so I am glad for that.",product,leakage,positive,does not leak like other bottles
+AS0134,I still use the plastic straw when I leave the house so that I don't have to worry about breakage during transport etc...,product,durability,neutral,uses plastic straw during transport to avoid breakage
+AS0135,I drink water all day long non stop and was looking for a new tumbler for it.,irrelevant,none,none,buying context only
+AS0136,The black grip is comfortable and doesn't slide around.,product,design_usability,positive,comfortable non-slip grip
+AS0137,It is exactly what I expected.,irrelevant,none,none,generic
+AS0138,-The carry strap seems durable and does its job of not breaking under full water bottle weight.,product,durability,positive,aspect2=portability;sentiment2=positive;carry strap durable
+AS0139,I like the rubber sleeve to protect it.,product,durability,positive,protective rubber sleeve
+AS0140,"The filter supposedly lasts through 300 uses, which makes this bottle, valued at $9.99 at the time of the review, worth the minor expense.",product,value,positive,aspect2=durability;sentiment2=positive;filter lasts 300 uses for $9.99
+AS0141,I bought these at Walmart and would not recommend.,irrelevant,none,none,generic store mention
+AS0142,One lot code was dated 10/20 and the other was 9/20.,irrelevant,none,none,lot code date statement
+AS0143,Glow so it could be easily located in the dark; what a joke!,product,design_usability,negative,glow-in-the-dark feature failed
+AS0144,Their teas are great and I love the love flavors they have.,irrelevant,none,none,not a bottle (tea flavors)
+AS0145,"It has a flip top that has a secure lock so you can protect the opening you are drinking from, from dust, dirt, germs or whatever else really.",product,design_usability,positive,flip top lock keeps spout clean
+AS0146,Many people are getting away from their addiction to plastics.,irrelevant,none,none,general comment about plastics
+AS0147,I'm not convinced the last will last longer.,,,,ambiguous
+AS0148,Stays on for a while but very easily slips off.,,,,ambiguous
+AS0149,You can adapt the fuel to a larger fuel source but that defeats the purpose of the portability.,irrelevant,none,none,not a bottle (camp stove fuel adapter)
+AS0150,I would suggest brining a water bottle as a backup as it will screw on to most!,irrelevant,none,none,about a filter/item screwing onto a water bottle
+AS0151,The bottle seams really sturdy and will be hard to break.,product,durability,positive,"sturdy, hard to break"
+AS0152,But water stays nicely cold!,product,insulation,positive,water stays nicely cold
+AS0153,The threading is recessed from the lip and doesn't interfere with drinking at all..,product,design_usability,positive,recessed threading comfortable to drink from
+AS0154,But I had such good luck with my original bottle that I purchased two more through this seller.,seller_delivery,none,none,repeat purchase from seller
+AS0155,I was hoping to receive the bottle that is in the picture.,seller_delivery,none,none,received different bottle than pictured
+AS0156,Three cubes of ice with cold water in the morning and there is still ice remaining in the evening!,product,insulation,positive,ice lasts morning to evening
+AS0157,"I'm not sure I understand the ""boot"".",product,design_usability,neutral,questioning the rubber boot
+AS0158,This is not a lot of gear and the way this bag is configured is not at all for this application.,irrelevant,none,none,not a bottle (bag configuration)
+AS0159,Plus I love having more than one bottle so I can grab one for short trips and to keep myself refreshed on breaks when performing.,irrelevant,none,none,generic usage context
+AS0160,It complements my Hydro Flask.,irrelevant,none,none,accessory/other item complementing a Hydro Flask
+AS0161,"My kid loves this bottle and says the water tastes good, so it works for me-- drink up!",product,other,positive,water tastes good
+AS0162,I needed a new stainless mug for my travel coffee brewing.,irrelevant,none,none,purchase context (travel mug)
+AS0163,"I still use it daily, I just can't keep it in my purse.",product,portability,negative,cannot keep in purse
+AS0164,I use this bottle everyday.,irrelevant,none,none,generic usage
+AS0165,I know the ease of being able to put them in the dishwasher is a great feature.,product,cleaning,positive,dishwasher safe
+AS0166,They make it sound like the water stays as cold as a yeti cup no way near as I filled both to test and by morning yeti still had Ice and iron flask none.,product,insulation,negative,lost ice faster than Yeti
+AS0167,Cap is steel as well with no plastic.,product,other,neutral,steel cap with no plastic
+AS0168,Wanted glass really but there are no infusion glass bottles.,product,other,negative,no glass option available
+AS0169,I wanted to use it on a water bottle for my grandson.,irrelevant,none,none,accessory intended for a water bottle
+AS0170,"Because of the packaging, it came with a really intense artificial smell inside, so I really had to let it soak and rinse it out several times to get rid of it.",mixed,cleaning,negative,strong artificial smell blamed on packaging
+AS0171,My biggest grip is the drinking hole is too small to get a good drink of water out of when you are really thirsty it seams to be designed for sipping.,product,design_usability,negative,drinking hole too small
+AS0172,"This lid flew off an Ozark mug and spilled coffee all over me, the rug and my dog.",product,leakage,negative,lid flew off and spilled coffee
+AS0173,Not really worth the money.,product,value,negative,not worth the money
+AS0174,The lids are fragile and will crack very easily.,product,durability,negative,lids fragile and crack easily
+AS0175,"Well, I took the other one to work today and when I drank from it, it made me have a sore throat feeling.",product,other,negative,drinking from it caused sore throat feeling
+AS0176,"Dishwasher safe, been through the wash cycle several times no fading or discoloration.",product,cleaning,positive,"aspect2=durability;sentiment2=positive;dishwasher safe, no fading"
+AS0177,This bottle cracks very easily.,product,durability,negative,cracks very easily
+AS0178,"By the time I am getting to the bottom of my bottle, the ice has melted, but the water is still cold.",product,insulation,positive,water stays cold even after ice melts
+AS0179,"The bottle itself is flimsy, meaning it collapses while you're drinking from it.",product,durability,negative,"flimsy, collapses while drinking"
+AS0180,"I stopped drinking and the feeling went away, I tried it again, and again I got a sore throat feeling.",product,other,negative,health/taste issue from drinking
+AS0181,These handles do not work with my tumbler.,irrelevant,none,none,about tumbler handle accessory
+AS0182,"I even decided to remove the small, round clear plastic thing that the straw pushes up against, as that is where the most visible gunk is found.",product,cleaning,negative,gunk collects under clear plastic straw ring
+AS0183,I loved the color and idea.,product,design_usability,positive,loved the color and idea
+AS0184,It has a little strap on it too if you want to carry it.,product,portability,neutral,has carry strap
+AS0185,"It will take 2 weeks to get it - but it will keep liquids very, very cold for a very long time.",mixed,insulation,positive,takes 2 weeks to arrive
+AS0186,It is very sturdy; even the straw is very thick.,product,durability,positive,"very sturdy, thick straw"
+AS0187,The vacuum insulated walls work wonders and more than do thier job!,product,insulation,positive,vacuum insulated walls work wonders
+AS0188,Easy to put on and take off (doesn't snag on my elbows going on or off).,irrelevant,none,none,not a bottle (apparel/strap/brace)
+AS0189,I wanted to aim for three liters a day and each full Nalgene is a liter making it easy to keep track.,product,other,positive,1L capacity makes tracking easy
+AS0190,I leave this sitting in the sun with cold water in it all the time.,product,insulation,neutral,usage note leaving cold water in sun
+AS0191,"Unfortunately, I threw away the box and bubble wrap so will keep and use like the other stainless steel bottles I own because I do like the rose gold color.",mixed,design_usability,positive,likes rose gold color; kept because threw away box/bubble wrap
+AS0192,The entire thing looks nice and well put together and has a good heft without feeling heavy.,product,design_usability,positive,aspect2=weight;sentiment2=positive;good heft without feeling heavy
+AS0193,But its light and simple and looks like it will fall apart but not for a while.,product,weight,positive,aspect2=durability;sentiment2=negative;light but looks like it will fall apart
+AS0194,There is a metal insert under the cap which would strain out ice when drinking.,product,design_usability,neutral,metal ice-strainer insert under cap
+AS0195,"Handle needs to be like the Hydro Flask sport caps, you can use more than one finger :-)",product,design_usability,negative,handle only fits one finger
+AS0196,"This type of bottle, therefore, is targeted to people like me - I can't stand the taste of ""plain"" water but must have some sort of flavoring to it.",product,other,neutral,plain water taste preference / infuser purpose
+AS0197,I love this item in many ways one a water bottle with bluetooth Speaker wow.,product,other,positive,water bottle with bluetooth speaker
+AS0198,Will keep liquids cold for hours.,product,insulation,positive,keeps liquids cold for hours
+AS0199,Leakproof and easy to use.,product,leakage,positive,aspect2=design_usability;sentiment2=positive
+AS0200,The thing I like about this over others in the Kleen Kanteen range is the lip and threading.,product,design_usability,positive,lip and threading
+AS0201,Contemplated returning it.,seller_delivery,none,none,contemplated returning
+AS0202,"I've run lots of different sources of water through it, including the horrendous well water at my in-laws home, and it always tastes as fresh as bottled without the expense and environmentally unfriendly disposable bottles.",product,other,positive,filtered water tastes fresh
+AS0203,My Mom is older and I wanted to get her something for easy to use and not awkward.,irrelevant,none,none,buying intent only
+AS0204,I believe these are hand-wash only due to the type of plastic.,product,cleaning,neutral,hand-wash only
+AS0205,It gets comments at the gym because the color is so sleek.,product,design_usability,positive,sleek color
+AS0206,"This bottle is great for the first few weeks, but the top part is just impossible to clean well.",product,cleaning,negative,top impossible to clean well
+AS0207,"They wash easily in the dishwasher, which I do despite them saying to hand wash, because I don't care that the paint comes off the outside.",product,cleaning,positive,aspect2=durability;sentiment2=negative;dishwasher safe but paint peels
+AS0208,Did not waterproof my coat,irrelevant,none,none,not a bottle (coat waterproofing)
+AS0209,Love these teas so much and the water bottle system.,irrelevant,none,none,generic praise mentioning teas
+AS0210,With no sweating or condensation.,product,insulation,positive,no sweating or condensation
+AS0211,I ordered two of these bottles for my husband and I to stick in our bags when we travel.,irrelevant,none,none,order/travel context only
+AS0212,"I use insulated water bottles all the time but love glass bottles, so was very interested in this.",irrelevant,none,none,buying interest background
+AS0213,":( These are also noisy - I read that in another review and it doesn't bother me at all, but I guess it might be an issue if your kid is using this in a classroom.",product,other,negative,noisy bottle
+AS0214,"I love the magnetic closure cap and despite the large size, this is very easy to hold.",product,design_usability,positive,"aspect2=portability;sentiment2=positive;magnetic cap, easy to hold"
+AS0215,All in all this is a very good water bottle and I highly recommend it.,irrelevant,none,none,generic
+AS0216,"This was great while it lasted, my son loved rolling down the bands and “helping” me finish my water.",irrelevant,none,none,unclear/generic child anecdote
+AS0217,"(Super Glue and Gorilla Glue wouldn't adhere to the silicone.) I contacted the seller and he acknowledged there is a problem with the O ring, stated the next ones to be made will have a better O ring, but didn't offer to replace it.",mixed,durability,negative,O-ring defect acknowledged by seller; no replacement offered
+AS0218,"In short, I had to really work to take a drink from this bottle.",product,design_usability,negative,hard to drink from
+AS0219,"I'm not a big fan of the screw top, so this was great for staying hydrated.",product,design_usability,positive,alternative to screw top
+AS0220,This Water Bobble certainly met that expectation even with the battering it went through as I lugged it everywhere.,product,durability,positive,survived battering lugging it everywhere
+AS0221,As a women it makes it super easy to carry all around.,product,portability,positive,super easy to carry
+AS0222,"I contacted Hydro Flask to see if I could order some small o-rings and they replied - don't worry, it has a lifetime warranty!",seller_delivery,none,none,customer service/lifetime warranty response
+AS0223,I like the shape of these tumblers.,product,design_usability,positive,likes tumbler shape
+AS0224,"Np, I thought, I'll buy a new mouthpiece.",irrelevant,none,none,statement about buying replacement mouthpiece
+AS0225,"During this Corona Virus Pandemic shelter in place time period, I greatly appreciate anyone that cheers us up and makes us laugh.",irrelevant,none,none,unrelated pandemic comment
+AS0226,"Didn’t want to spend $60+ dollars buying at the school, so I was really psyched when I found them much cheaper!",product,value,positive,found much cheaper
+AS0227,I do love this water bottle although I wish it held more water.,product,other,negative,wish it held more water (capacity)
+AS0228,Great price in comparison shopping.,product,value,positive,great price
+AS0229,"But, after using them for a few months, here's what I think.",irrelevant,none,none,introductory filler
+AS0230,The big front pocket for golf balls is the only one with ample room.,irrelevant,none,none,not a bottle (golf bag pocket)
+AS0231,"If the hole was bigger (about 3/4"" would be perfect for me) my review would probably go up 2 stars.",product,design_usability,negative,drinking hole too small
+AS0232,Despite my view this is an expensive water bottle I am improving my 3 star to 5 star.,product,value,negative,expensive water bottle
+AS0233,This is my favorite water bottle - I always go back to this one since it came out years so.,irrelevant,none,none,generic favorite statement
+AS0234,"As a result, I was not comfortable putting in my bag, as I knew it would get knocked around and would most likely not just leak, but spill.",product,leakage,negative,worried it will leak/spill in bag
+AS0235,I don't recommend this for small hands.,product,portability,negative,not good for small hands
+AS0236,"Straw allows you to drink with the bottle held in place- *lid works without straw attachment… You just need to tip the bottle, this is mostly how we use!",product,design_usability,neutral,straw and tip-to-drink lid description
+AS0237,I would guess that really doesn't matter too much since people put fruit in the their water.,irrelevant,none,none,unclear/no aspect
+AS0238,So the jar can sustain a beating during shipping and arrive with dents.,seller_delivery,none,none,shipping damage/dents
+AS0239,I haven't had any problems with leaking.,product,leakage,positive,no leaking problems
+AS0240,I just don't care for plain water and I feel so wasteful drinking bottles of water anyway..but I can't stand the taste of tap water.,irrelevant,none,none,"personal water taste preference, no product review"
+AS0241,It does not leak and it's very easy to clean.,product,leakage,positive,aspect2=cleaning;sentiment2=positive
+AS0242,The first one I had lasted for 3 years on daily use.,product,durability,positive,lasted 3 years daily use
+AS0243,I liked the sticker but it didn't stick as well as I thought it would.,product,durability,negative,sticker didn't stick well
+AS0244,Makes any ol' water fountain or tap water taste fine.,product,other,positive,improves water taste
+AS0245,"First of all, it's too big for my hands.",product,portability,negative,too big for hands
+AS0246,The water bottle part itself is rather small.,product,other,negative,bottle capacity rather small
+AS0247,"Also, the colors are beautiful!",product,design_usability,positive,beautiful colors
+AS0248,"today, they told me they would either send me a new bottle (I told them I already bought a new one - different brand) or refund m 50%.",seller_delivery,none,none,replacement or 50% refund offer
+AS0249,Its a nice surprise delivered directly to them.,seller_delivery,none,none,delivered directly
+AS0250,I'll report back in once I inevitably drop it.,irrelevant,none,none,placeholder update comment
+AS0251,"When you close the top, it was built to lock into place, but instead you really had to push on the mechanism to ensure it was locked.",product,design_usability,negative,lock mechanism hard to push shut
+AS0252,"The bottle to me is so stunning, it encourages me to use it and hydrate up!!",product,design_usability,positive,stunning bottle
+AS0253,I left the shorter wires in place for now.,irrelevant,none,none,not a bottle (wires)
+AS0254,good enough for reloading.,irrelevant,none,none,not a bottle (reloading)
+AS0255,Only reason I'm giving two stars is because it was keeping the water cold previously but not as long as other brands.,product,insulation,negative,stopped keeping water cold as long as other brands
+AS0256,I also ran it through the dishwasher (not the top) and that worked really well.,product,cleaning,positive,dishwasher safe
+AS0257,I thought this bottle would be leakproof but it is NOT,product,leakage,negative,NOT leakproof
+AS0258,"Quality is good, but they should come complete with an insulated cover, since with ice they cause outside to sweat...",product,insulation,negative,sweats on outside with ice
+AS0259,when filled and was too heavy to lug around throughout my day.,product,weight,negative,too heavy when filled
+AS0260,This is pretty comfortable on my hour walk and it holds enough water -- 18 ounces between the two little bottles.,product,portability,positive,"aspect2=other;sentiment2=positive;comfortable walk, 18 oz capacity"
+AS0261,I've had this product for 4 or 5 years but when I moved to a different State I left it behind.,product,durability,positive,had product 4-5 years
+AS0262,It will not be much use for anything.,irrelevant,none,none,generic negative
+AS0263,The push n flow lid leaks around the neck of the bottle.,product,leakage,negative,lid leaks around neck
+AS0264,Order this piece of garbage today.,irrelevant,none,none,sarcastic generic negative
+AS0265,"Once that's gone, it works fine.",irrelevant,none,none,no context
+AS0266,"If you aren't zipping the cap closed, hold the bottle by the Nalgene cap's loop.",product,design_usability,neutral,Nalgene cap loop usage tip
+AS0267,Boo :( Good thing I found it on Amazon for cheaper.,product,value,positive,found cheaper on Amazon
+AS0268,Don't try to drink this while moving.,product,design_usability,negative,cannot drink while moving
+AS0269,I was using a slightly larger plastic bottle but find this bottle in this size is great as I don't need to cram as much ice in the bottle to keep it chilled.,product,insulation,positive,aspect2=portability;sentiment2=positive;stays chilled with less ice
+AS0270,"These are made for the stainless steel water bottles,,,, but has a serious design flaw,, the connecting piece should be made of something flexible I have broken three of them in no time you can't even pick up the water bottle without breaking it,, they are hard and brittle and snap so easy,, been waiting for the company to send me one they know they have a problem with this design never heard from them over a year now.",mixed,durability,negative,broken connecting piece 3 times; company never sent replacement
+AS0271,"I have been looking for this version of the bottle, but it's not it.",irrelevant,none,none,wrong version expectations
+AS0272,"This water bottle with the motivational sayings on it is perfect for me, it is a great reminder to drink water.",product,design_usability,positive,motivational sayings
+AS0273,"It is easy to clean, I just wipe it off when he gets something on it and he is back in action.",product,cleaning,positive,"easy to clean, wipes right off"
+AS0274,"I assume that if the bottle is dropped very much, the plastic top could break or crack.",product,durability,negative,assumes plastic top could crack if dropped
+AS0275,I love the motivational writing on the bottle.,product,design_usability,positive,motivational writing
+AS0276,"The cap, unfortunately, can be lost if you are not careful, and then you may be left with a flower vase instead of drinking vessel.",product,design_usability,negative,unattached cap can be lost
+AS0277,I look forward to having and using this water bottle bag for years to come.,irrelevant,none,none,about a water bottle bag accessory
+AS0278,Now I have this strap that allows me to put it on my shoulder.,product,portability,positive,shoulder strap
+AS0279,"The only way to clean them is to use a straw brush, which is not included.",product,cleaning,negative,requires straw brush not included
+AS0280,So no direct sunlight was on the coolers at any time.,irrelevant,none,none,not a bottle (coolers)
+AS0281,So it easily falls into the bottle!,irrelevant,none,none,no context ('it easily falls into the bottle')
+AS0282,I was bringing a glass water bottle with me knowing eventually it would drop and break.,irrelevant,none,none,context about previous glass bottle
+AS0283,I highly recommend this item.,irrelevant,none,none,generic
+AS0284,"They will prevent noise on counters, not protective and disappointing thin.",irrelevant,none,none,not clearly a bottle (thin coasters/boots)
+AS0285,"I'd rather save energy and money using my dishwasher for a full load of things, than have to wash all these party cups by hand.",irrelevant,none,none,not a bottle (party cups)
+AS0286,"My only complaint is the handle, though helps carrying, is in an odd position and I hit my glasses on it since it is so close to the straw.",product,design_usability,negative,handle positioned oddly near straw
+AS0287,"I purchased the lime green because it is highly visible making the bottle easy to find in a gym bag, dark car, etc.",product,design_usability,positive,high-visibility lime green easy to find
+AS0288,I just wish I could but a slightly bigger bottle!,product,other,negative,wish it were slightly bigger capacity
+AS0289,":( I did drop it but I bought a plastic water bottle so that in the event it did fall, it wouldn't break.",product,durability,positive,plastic didn't break when dropped
+AS0290,collapsible water bottle plus this for tournaments.,irrelevant,none,none,mention of collapsible bottle with another item
+AS0291,"But they are good to drink from when they are full, but when you get about half way through the bottle folds in half and hangs down.",product,durability,negative,folds in half when half full
+AS0292,It kept bubbling as I was applying it.,irrelevant,none,none,not a bottle (application/sticker/coating)
+AS0293,"It is sleek, stylish, and does keep beverages warm or cold, depending on the liquid that's carried.",product,insulation,positive,aspect2=design_usability;sentiment2=positive
+AS0294,An iPhone 5 with no casing may squeeze in but not one with a robust case.,irrelevant,none,none,not a bottle (phone pocket)
+AS0295,I can't put it upside down in the dishwasher because the hole is too small to go over the prongs on the rack so I have to wash it out by hand.,product,cleaning,negative,cannot fit on dishwasher rack prongs
+AS0296,Look forward to using this more in my runs.,irrelevant,none,none,generic future intent
+AS0297,UPDATE: I used this bottle for about a week and it broke.,product,durability,negative,broke after about a week
+AS0298,"Love my new water bottle, it's exactly what I had been looking for.",irrelevant,none,none,generic
+AS0299,"I know there are also apps out there that are devoted just to helping folks drink more water, so that's an idea if you're having the same issue.",irrelevant,none,none,general comment about hydration apps
+AS0300,"Every evening I put the fruit in the infuser that is accessible through the bottom of the bottle, I then fill the actual bottle about half full of ice, and then fill the rest of the way with water.",product,design_usability,neutral,fruit infuser usage description
+AS0301,"I use a little electric stirrer to initially mix the powder, so that during the initial shake it doesn't get clotted powder in in spout/on the lid, so that isn't an issue.",product,cleaning,neutral,mixing tip to avoid powder clotting in spout
+AS0302,"It's very convenient because I can put my passport/ID, boardingpass, cell phone, keys and credit cards all in one place.",irrelevant,none,none,not a bottle (travel pouch/wallet)
+AS0303,I love that it has a little handle for easily carrying it.,product,portability,positive,handle for easy carrying
+AS0304,Rear water bladder area will hold 13.3 MBP.,irrelevant,none,none,not a bottle (backpack laptop sleeve)
+AS0305,It may work well to carry ammo as their marketing vid suggests.,irrelevant,none,none,not a bottle (ammo pouch)
+AS0306,"I can't get myself to return it, but if you're sensitive to a metal taste, I wouldn't recommend this.",product,other,negative,metal taste
+AS0307,I never fold it up since it's too much for a hassle.,product,portability,negative,folding up is too much hassle
+AS0308,I was looking forward to this—I have another Bubba product that is superb.,irrelevant,none,none,brand expectation only
+AS0309,"However - if you DO fit this belt, it has great, big bottles that are easy to get in and out of the pockets.",irrelevant,none,none,about hydration belt with bottles
+AS0310,It's much sturdier than the original lid that came with the Hydro Flask.,product,durability,positive,sturdier than original Hydro Flask lid
+AS0311,Cold is simply transferred to the surface of the vessel and lost.,product,insulation,negative,cold transferred out and lost
+AS0312,I bought these for a replacement and found that they work much better.,irrelevant,none,none,generic replacement comparison
+AS0313,I chipped the edge of it when I knocked it over on my desk.,product,durability,negative,edge chipped when knocked over
+AS0314,I can go for walks on the beach this is a perfect gift.,irrelevant,none,none,generic gift comment
+AS0315,I bought the larger size and My daughter in Kinder loved using it for school.,irrelevant,none,none,generic usage context
+AS0316,This cool stuff neoprene cozy has those others beat!,irrelevant,none,none,about neoprene cozy accessory
+AS0317,I bought this and 2 other bottle boots to see what which would work best.,irrelevant,none,none,about bottle boot accessories
+AS0318,The towel comes with a handy carrying case that I actually think I'll use.,irrelevant,none,none,not a bottle (towel)
+AS0319,"It is nice to have a glass bottle instead of plastic, but my bottle came in without a plastic insert, so it spills.",mixed,leakage,negative,came without plastic insert so it spills; likes glass material
+AS0320,The stitching seemed secure and I didn't notice loose ends anywhere.,irrelevant,none,none,not a bottle (stitching on bag/belt)
+AS0321,The markings are great reminders that help me stay on track.,product,design_usability,positive,motivational markings helpful
+AS0322,"What I love about it is that it holds temperature well, has stainless steep cap and does not leak.",product,insulation,positive,aspect2=leakage;sentiment2=positive
+AS0323,"Overall, great for an everyday bag, a quick hike bag, but I especially see this being used if you are a cyclist.",irrelevant,none,none,not a bottle (bag)
+AS0324,The extra capacity over a 16oz bottle is nice but make sure your frame is big enough to fit your frame.,irrelevant,none,none,bike frame fit note for bottle
+AS0325,"Well, when you unzip the pockets, you can slide your open hand in and feel both sides of the pocket pressing on your hand!",irrelevant,none,none,not a bottle (pocket)
+AS0326,"Its big, but still comfortable enough, and there is a mesh backing so it doesn't get too hot against my body.",irrelevant,none,none,not a bottle (mesh backing pack/belt)
+AS0327,"If you're looking for a great gift for that golfer in your life, please try this.",irrelevant,none,none,generic gift comment (golf)
+AS0328,Bought this to make sure my bf's water bottle can be strapped in and not fall out while hiking.,irrelevant,none,none,about a bottle strap accessory
+AS0329,"I like my sports-water cold, but don't want to chew on ice during exercise.",irrelevant,none,none,personal drink preference
+AS0330,"For comparison, my wife bought a Nike insulated water bottle at the same time I bought this one and even she had to admit this keep cold/hot for longer than her more expensive Nike water bottle.",product,insulation,positive,aspect2=value;sentiment2=positive;beats pricier Nike bottle
+AS0331,Keeps water cold but too hard to use,product,insulation,positive,aspect2=design_usability;sentiment2=negative
+AS0332,Exactly exactly like hydro flask.,product,design_usability,neutral,looks/feels like Hydro Flask
+AS0333,You must drink half your body weight in water each day to be healthy.,irrelevant,none,none,general health advice
+AS0334,This is a Great looking water bottle in every aspect- complete with your own tiny dancer!,product,design_usability,positive,great looking
+AS0335,"Better than other cups I've had like this, and I hate when the lid is loose.",product,design_usability,positive,lid not loose
+AS0336,Ice will not fit inside of it either.,product,design_usability,negative,opening too small for ice
+AS0337,wouldn't suggest this to osmeone else,irrelevant,none,none,generic
+AS0338,"Second, if you hold on to the bottle when you open it, the water",irrelevant,none,none,truncated incomplete sentence
+AS0339,I would not purchase this if I could do it again.,irrelevant,none,none,generic
+AS0340,"One hand to hold up near the opening and the other hand to hold up the bottom of the bottle, making it very inconvenient if you have anything in your other hand.",product,design_usability,negative,"requires two hands to hold, inconvenient"
+AS0341,"This is the Nathan belt I have: [[ASIN:B000RJHU98 Nathan Speed 2 Waist Pack with Two 10-Ounce Nutrition Flasks (Grey, Large)]].",irrelevant,none,none,product reference/link to waist pack
+AS0342,But unfortunately I discoed this when I was ready to use it on vacation so I could no longer return it.,seller_delivery,none,none,missed return window
+AS0343,The strainer basket keeps them from getting swallowed.,product,design_usability,positive,strainer basket works well
+AS0344,They went to trash after 2 disasterous uses.,product,durability,negative,trashed after 2 uses
+AS0345,"I've been a Nalgene user since 2003, so I had to try this to see how it compared.",irrelevant,none,none,brand loyalty background
+AS0346,This bottle is very poorly made.,product,durability,negative,very poorly made
+AS0347,I included comparisons to the version with the straw for your convenience to help you pick the right one for you.,irrelevant,none,none,meta review note
+AS0348,Problem is that function has stopped working after a month and a half.,product,durability,negative,stopped working after 1.5 months
+AS0349,"This water bottle has a fairly narrow opening so I might be able to fit smaller ice cubes in it which is fine, but I did like having the big ice cubes in my water bottle because they do melt more slowly, keeping the water cold longer.",product,design_usability,negative,narrow opening can't fit big ice cubes
+AS0350,"When I got to the bottom of my flask there was about a cm of water left that the straw couldn't get, blaming it on my cutting skills I re-cut the 2nd straw only to have the same issue.",product,design_usability,negative,straw doesn't reach bottom of flask
+AS0351,"Once wrestling season is over, it may find a new use!",irrelevant,none,none,unrelated seasonal comment
+AS0352,The easy to keep clean design was the main reason I fell in love with these bottles a couple years ago...,product,cleaning,positive,easy to keep clean design
+AS0353,"the handle has a clasp, so you can hook it on to things, and it comes with a straw.",product,portability,neutral,aspect2=design_usability;sentiment2=neutral;handle clasp and straw
+AS0354,"I loved this product for one month, then it quit working.",product,durability,negative,quit working after one month
+AS0355,"Black and green teas will oversteep and get bitter, so you're basically constricted to herbal and fruit teas.",product,other,negative,infuser oversteeps black/green tea
+AS0356,And the bottle is also great.,irrelevant,none,none,generic
+AS0357,Insulated bottles shouldn't sweat.Doesnt stay cold at all.,product,insulation,negative,sweats and doesn't stay cold
+AS0358,"Durable, leak-proof, and comes in lots of cute colors!",product,durability,positive,aspect2=leakage;sentiment2=positive
+AS0359,It is pretty pricey for a water bottle but I am hooked on the extra ounces of fluid you can put into it.,product,value,negative,aspect2=other;sentiment2=positive;pricey but loves extra capacity
+AS0360,"water bottles, and it even protected our gear during a couple of brief rainstorms.",irrelevant,none,none,not a bottle (bag protecting gear)
+AS0361,Perfect as a reusable water bottle.,irrelevant,none,none,generic
+AS0362,I mananged to get it to sink before it leaked all over my counter.,product,leakage,negative,leaked all over counter
+AS0363,The lid is difficult to open and obstructs your ability to drink from the bottle easily.,product,design_usability,negative,lid hard to open and obstructs drinking
+AS0364,"Of course if you turn it completely upside down it will spill drink out, but using it normally, it doesn't leak at all.",product,leakage,positive,does not leak in normal use
+AS0365,This is my honest and true feedback.,irrelevant,none,none,meta review statement
+AS0366,The magnetic lid is fantastic and seals great!,product,leakage,positive,aspect2=design_usability;sentiment2=positive;magnetic lid seals great
+AS0367,But I'm kind of nuts about ice and cold drinks.,irrelevant,none,none,personal drink preference
+AS0368,"I have a 32 ounce bottle, but have been wishing for just that extra boost of 40 ounces to get me through the final part of my day, so I was pleased to find this insulated tumbler with a straw for easy sipping in the car.",product,other,positive,"aspect2=insulation;sentiment2=positive;40 oz capacity, easy car sipping"
+AS0369,Occasionally one of my bottles will have a leaky straw issue where it's hard to suck the liquid out of the bottle because of air seapage but for the most part...it's reliable.,product,leakage,negative,occasional leaky straw air seepage
+AS0370,"If I had one leak, that's an obvious DOA (dead on arrival), but 6, sorry, there's a real issue there.",product,leakage,negative,6 leaked — systemic defect
+AS0371,"All of my SM water bottles and tumblers I’ve bought over the last year plus have done great in the dishwasher top shelf, hold the cold for several hours, and look great.",product,cleaning,positive,"aspect2=insulation;sentiment2=positive;dishwasher safe, holds cold, looks great"
+AS0372,"One complaint (not worth a second star), the label all came off when I opened it, so now it just looks kind of dumb...",product,durability,negative,label came off on opening
+AS0373,"Strong zippers, pulls & buckles all around.",irrelevant,none,none,not a bottle (zippers/buckles on bag)
+AS0374,"Unfortunately, this items fails miserable at one of these tasks, and so it fails overall.",irrelevant,none,none,generic failure without aspect
+AS0375,This was great!....until it got a tiny tiny hole towards the edge where the plastic is sealed from normal wear and tear (rolling it up as it gets empty and for storage).,product,durability,negative,hole developed at plastic seam from normal wear
+AS0376,I bought this to fit on a Camelbak water bottle whose top had died.,irrelevant,none,none,buying context for replacement top
+AS0377,It has been 100% leak proof!,product,leakage,positive,100% leak proof
+AS0378,I absolutely love the hyper flow cap - you bite it with your teeth and I can drink so much more water without even noticing or thinking about it.,product,design_usability,positive,loves hyper flow bite cap
+AS0379,"Still thought, this is a good quality product!",irrelevant,none,none,generic
+AS0380,5 – 6-bucks would be much more appropriate.,product,value,negative,"overpriced, $5-6 more appropriate"
+AS0381,*if charger trouble they include tips as well.,irrelevant,none,none,not a bottle (charger)
+AS0382,"I have just started my running career and wanted something to hold my keys, phone and ID.",irrelevant,none,none,not a bottle (running pouch)
+AS0383,But it's off to a bad start.,irrelevant,none,none,generic negative
+AS0384,RUNS LIKE A FAUCET ALL OVER YOUR CLOTHES WHEN YOU TILT TO DRINK.,product,leakage,negative,pours like a faucet onto clothes
+AS0385,My mother was going into the hospital for surgery and I loaned her mine.,irrelevant,none,none,personal anecdote
+AS0386,The straps are easy to adjust on the fly.,irrelevant,none,none,not a bottle (adjustable straps on pack)
+AS0387,I have used Klean Kanteen bottles for years now [both Classic and Insulated] and I am quite disappointed in this experience.,irrelevant,none,none,generic disappointment
+AS0388,"It's there when you need it, and out of the say when you don't.",irrelevant,none,none,vague filler
+AS0389,"It's been over a month, however I didn't use it until about 7 weeks ago as I was using my last coffee cup that wasn't a vacuum sealed cup.",irrelevant,none,none,background context before using cup
+AS0390,"but you'll likely realize, like I did, you won't need or use it.",irrelevant,none,none,vague filler
+AS0391,I fill it at night so it’s ready for me In the morning.,irrelevant,none,none,routine usage note
+AS0392,I really don't want to take it with me again but now I just feel like I wasted money.,product,value,negative,wasted money
+AS0393,Too large for my bottle—I wish they made the 40oz size with the removable wallet instead of the sewn-in model.,irrelevant,none,none,about bottle carrier/wallet accessory
+AS0394,Branding: I simply feel strange about branding on really low-end items.,product,design_usability,negative,branding on low-end item
+AS0395,So they work well but if they fall on the lid they'll break and they don't sell lids.,mixed,durability,negative,lid breaks on drop; replacement lids not sold
+AS0396,The dent on its own was disappointing but not a huge deal.,product,durability,negative,dent disappointing
+AS0397,Would recommend something like a Yeti that won’t sweat and will keep your water cold.,product,insulation,negative,sweats / fails to keep cold (recommends Yeti)
+AS0398,Smarter design could quickly solve this problem.,product,design_usability,negative,design could solve issue
+AS0399,Used on a recent hike in the Catskill mountains.,irrelevant,none,none,usage context only
+AS0400,These bottles leak and explode very dangerous and these are as bad as the Aquasana bottles.,product,leakage,negative,aspect2=durability;sentiment2=negative;leak and explode

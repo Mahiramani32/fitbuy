@@ -33,3 +33,8 @@ python ml/check_consistency.py --help # blind re-labelling for self-agreement
 - One category (bottles), English and Hinglish only.
 - Parsed specs need manual verification.
 - Targeted extra/weight test sets are not representative samples. Use them for per-class results only.
+
+## Training labels workflow
+1. `python ml/build_training_set.py prepare` writes `data/labelled/train_review/train_to_review.csv` (rows where the two AI drafts disagree) and a 40-row spot-check of agreed rows.
+2. A human fills the `final_*` columns.
+3. `python ml/build_training_set.py merge` writes `data/labelled/train_final.csv`.

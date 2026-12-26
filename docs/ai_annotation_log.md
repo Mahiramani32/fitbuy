@@ -27,3 +27,6 @@
 - Regional-language phrases (e.g., Hinglish, Tamil/English, Telugu/English) were annotated directly where meaning was clear, with lower confidence where slang was uncertain.
 
 **Note (26 Dec 2026):** the output files were moved to `data/labelled/ai_drafts/` as `flipkart_test200_blind_antigravity.csv` and `amazon_test400_blind_antigravity.csv`. The training drafts from this annotator are `flipkart_train800_draft_antigravity.csv`. A second draft by a different AI is `flipkart_train800_draft_claude.csv`.
+
+## Third opinion on the 208 disagreement rows
+A third AI labelled the 208 rows where the two drafts disagreed, without seeing drafts A or B (file: data/labelled/ai_drafts/flipkart_train208_disagreements_third_ai.csv). It is only a suggestion; final labels are typed by a human in the `final_*` columns.

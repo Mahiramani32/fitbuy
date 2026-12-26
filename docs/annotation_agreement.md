@@ -18,7 +18,7 @@ Test sets were labelled by hand. An AI annotator (see `ai_annotation_log.md`) la
 
 ## Caveats (state these in the README)
 - The AI annotator labelled under guide v1.0. The human labels were later revised under v1.1 (stricter definition of `mixed`, no `seller_delivery` as an aspect), so four-class type agreement is **understated**. The yes/no seller-content question is unaffected by that change.
-- This comparison assumes the human labeller did not read the AI files before labelling.
+- The human labeller confirms they did not open any AI-label file before labelling the test rows, so the two sets of labels were made independently.
 - Flipkart text has lost negation words ("not", "but"), which limits how well anyone can label sentiment there.
 - Kappa between 0.6 and 0.8 is usually read as substantial agreement, and above 0.8 as almost perfect. Each class has few rows, so treat per-class figures as rough.
 - The extra and weight sheets were not labelled by the AI, so they have no agreement score.
